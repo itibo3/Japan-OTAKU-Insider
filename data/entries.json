@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T08:20:49.288552+09:00",
-  "total_entries": 31336,
+  "last_updated": "2026-12-02T16:48:55.394691+09:00",
+  "total_entries": 31494,
   "entries": [
     {
       "id": "otaku-news-202607202205-joi-bc091f",
@@ -42,6 +42,2308 @@
       "pinned_top": true,
       "_weekly_archived": false,
       "updated": "2026-09-04T23:11:42.015380+09:00"
+    },
+    {
+      "id": "figure-202612021644-rss-add02d",
+      "categories": [
+        "figure",
+        "event"
+      ],
+      "status": "active",
+      "title": "Gugenka is in charge of producing and creating the \"MF Bunko J Library\" world in VRChat, where users can read sample chapters of MF Bunko J titles.",
+      "title_ja": "Gugenka、VRChatでMF文庫J作品を試し読みできる「MF文庫J ライブラリー」ワールドのプロデュース・制作を担当",
+      "dates": {},
+      "description": "[Gugenka, Inc.]\nGugenka, Inc. (CEO: Masafumi Mikami) has announced that in the “MF Bunko J Library” world—which appears in “Virtual Sanrio Puroland,” the VR theme park operated by Sanrio Co., Ltd. on “VRChat”—the Sanrio Group’s...",
+      "source": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000402.000074603.html"
+      },
+      "tags": [
+        "figure",
+        "kotobukiya",
+        "merchandise"
+      ],
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/74603/402/74603-402-19dc43ea92336c353f17c2080dd230b7-1920x1080.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "_source_id": "prtimes-kotobukiya"
+    },
+    {
+      "id": "figure-202612021644-rss-5bec23",
+      "categories": [
+        "figure",
+        "event"
+      ],
+      "status": "active",
+      "title": "Gugenka to Showcase Store Customer Attraction and Sales Promotion Solutions Utilizing Character IP and XR at XR Kaigi 2026; Visitors Can Experience “XREAL AURA” and Sony’s Pre-Release “ELF-MN1” at the Event",
+      "title_ja": "Gugenka、XR Kaigi 2026にてキャラクターIP・XRを活用した店舗集客・販促ソリューションを展示「XREAL AURA」と発売前のソニーの「ELF-MN1」を会場で体験",
+      "dates": {},
+      "description": "[Gugenka, Inc.]\nGugenka, Inc. (Representative Director and CEO: Masafumi Mikami) will be exhibiting at the “XR Kaigi 2026” expo, to be held on Tuesday, December 1, and Wednesday, December 2, 2026, at Tokyo Port City Takeshiba. At the Gugenka booth (3-15) on the 3rd floor, visitors can interact with characters...",
+      "source": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000403.000074603.html"
+      },
+      "tags": [
+        "figure",
+        "kotobukiya",
+        "merchandise"
+      ],
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/74603/403/74603-403-a4000e2bb3cc821f5840c5ffd3cb98da-1920x1080.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "_source_id": "prtimes-kotobukiya"
+    },
+    {
+      "id": "vtuber-202612021643-rss-fb414f",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"Nextopia,\" a VTuber project operated by Horipro, will cease operations at the end of 2026; the affiliated VTubers will continue their activities independently going forward.",
+      "title_ja": "ホリプロ運営のVTuberプロジェクト「ねくすとぴあ」、2026年末で運営終了、所属VTuberは今後個人で活動",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 1, Horipro Co., Ltd. announced the end of its VTuber project “Nextopia.” Operations for the project and management of its affiliated streamers (VTubers) will conclude on December 31, 2026. (Nextopia Official […])\nThe post “Nextopia,” the VTuber project operated by Horipro, to end operations at the end of 2026; affiliated VTubers to pursue individual activities going forward appeared first on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/nextopia-project-end/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/12/5bb7b915833289b1fa6b863307d3eadd-kix.p8qt37dmbter-1024x558.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "vtuber-202612021643-rss-ebbe90",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"Vpoyo,\" Tracking Software That Makes VRM Avatars Move in a Bouncy, Wobbly Way, Now on Sale",
+      "title_ja": "VRMアバターがぽよぽよ動くトラッキングソフト「Vpoyo」発売",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On November 25, the Windows version of “Vpoyo,” a tracking software for VTuber streams, was released. The developer is LUCAS, a content creator. Currently, the software only supports facial tracking and cannot animate the entire body of avatars in the VRM file format [&#8230;]\nThe post “Vpoyo,” Tracking Software That Makes VRM Avatars Wiggle, Now Available appeared first on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/vpoyo-monarch-vtuber-tracking-software/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/12/82558dea9ccd7c2a8aa4d0b086b36285-kix.k8fib8fr3e0g.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "vtuber-202612021643-rss-e86eb1",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "Nijisanji's Keisuke Maemoto and Joe Rikichi Confirmed as Guest Commentators for the DDT Korakuen Hall Event",
+      "title_ja": "にじさんじの舞元啓介とジョー・力一、DDT後楽園大会の放送席ゲストに決定",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On December 9, DDT Pro-Wrestling will hold its event “GO UPDATE 2026 ~How About One More Wednesday DDT?~” at Korakuen Hall in Tokyo. Keisuke Maemoto and Joe [&#8230;] from the VTuber group “Nijisanji” will be appearing at this event as guests in the broadcast booth.\nThe post “Nijisanji’s Keisuke Maemoto and Joe Rikichi Confirmed as Broadcast Booth Guests for DDT Korakuen Event” appeared first on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/nijisanji-maimoto-joe-rikiichi-ddt-korakuen/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/12/90791b1d6deacec78467999f2e4646d2-kix.fz9n5rl9qzdf-1024x576.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "vtuber-202612021643-rss-d3bf99",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "A Must-Read for Aspiring Applicants! Summary of VTuber Audition Information [December 2026]",
+      "title_ja": "志望者必読！ VTuberオーディション情報まとめ【2026年12月】",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "In this article, we’ve compiled information on the major VTuber and virtual talent auditions currently accepting applications as of December 2026. Before You Audition: Is It Too Late to Start as a VTuber Now? Kizu in 2016 [&#8230;]\nThe post “A Must-Read for Aspiring VTubers! Summary of VTuber Audition Information [December 2026]” first appeared on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/vtuber-audition-matome-2026-12/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/05/f5bbf76e3d91aa4dfa8af5c4558328ee-kix.r3kt2yem4l6x-300x169.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "vtuber-202612021643-rss-c24e89",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "Memoa and Hanaka Meru, VTubers affiliated with Nanahapi, will graduate on December 31",
+      "title_ja": "ななはぴ所属VTuberめもあ・花鹿める、12月31日に卒業",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On November 30, SDPI Co., Ltd., the agency that manages Nanahapi, announced the graduation of its affiliated VTubers, Memoa and Hanaka Meru. Their graduation date is December 31, 2026. (From the official website) Details regarding the handling of their channels and social media accounts after graduation were also announced [&#8230;]\nThe post “NanaHapi-Affiliated VTubers Memoa and Hanaka Meru to Graduate on December 31” appeared first on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/nanahapi-memoa-hanashikameru-graduation/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/12/3a461b8715e87fe8c3f0a239d5380aa5-kix.ubn7o9g44hka-1024x605.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "vtuber-202612021643-rss-76607a",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "MoguLive is conducting a survey for the “VTuber Award 2026”!",
+      "title_ja": "MoguLive「VTuber Award 2026」アンケートを実施！",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "An announcement from Mogura VR. The MoguLive editorial team is currently conducting a survey for the “MoguLive VTuber Award 2026.” The survey is open until December 14. This project aims to recognize those who will shine in 2026 [&#8230;]\nThe post “MoguLive ‘VTuber Award 2026’ Survey Now Open!” first appeared on Mogura VR.",
+      "source": {
+        "url": "https://www.moguravr.com/mogulive-vtuber-award-2026-survey/"
+      },
+      "tags": [
+        "moguravr-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://assets.moguravr.com/uploads/2026/12/b983abb033be5787cc61d8f4ac7330ce-kix.wlwm47n4jqyy-1024x576.webp",
+      "_source_id": "moguravr-com"
+    },
+    {
+      "id": "game-202612021643-rss-e04eee",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "A \"Lucky Lilac\" Nu-St figure from *Uma Musume* will be available as a prize in the second week of December! She looks elegant and adorable sitting on a chair.",
+      "title_ja": "『ウマ娘』より「ラッキーライラック」ぬーストフィギュアが12月第2週プライズ展開！可愛らしく椅子に腰掛ける姿が優雅",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Noodle Stopper Figure: Lucky Lilac\" will be available as a prize starting in the second week of December!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191942.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1773496.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-d88434",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Ghost in the Shell\" Public Security Section 9's beloved partner, \"Fuchikoma,\" is now available as a plastic model kit! This adorable two-figure set is palm-sized and includes figures with mischievous and smirking expressions.",
+      "title_ja": "「攻殻機動隊」公安9課の愛すべき相棒「フチコマ」がプラキット化！手のひらサイズが可愛い2体セット、ムフフ顔やニシシ顔も付属",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The “VAKIT Platoon Ghost in the Shell: Fuchikoma 2-Man Cell Set” will be released in late April 2027! Pre-orders will begin sequentially starting December 3 on sites such as Preban.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191945.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815006.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-d7764e",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Bonbon Drop Stickers\": New Sanrio Characters Stickers Go on Sale December 8! A total of 8 designs, including monochrome patterns featuring Pocchacco, Little Twin Stars, Hello Kitty, and more.",
+      "title_ja": "「ボンボンドロップシール」サンリオキャラクターズの新作が12月8日発売！ポチャッコやリトルツインスターズ、ハローキティたちのモノトーン柄など全8種",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "New designs for \"Bonbon Drop Stickers: Sanrio Characters\" will go on sale starting December 8! They are scheduled to be available on the official Kuria online store starting in January 2027.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191946.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815075.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-d2a656",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Full Lineup Revealed for the \"Harry Potter and the Sorcerer's Stone\" 25th Anniversary Ichiban Kuji! Features Luxurious Items Like a \"Time-Turner\" Pocket Watch and a \"Sorting Hat\" Random Light",
+      "title_ja": "「ハリー・ポッターと賢者の石」公開25周年記念一番くじ全ラインナップ公開！“タイムターナー”の懐中時計、“組分け帽子”ランダムライトなど豪華",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Ichiban Kuji Harry Potter ~Welcome to Hogwarts~\" is scheduled for release on December 26!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191953.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815110.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-b020e2",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "A New Project Launches for “Chocotto Land,” Which Ended Service Early Due to Unauthorized Access! Driven by Fan Feedback, the MORPG That Ran for About 20 Years Heads Toward a “New Future”",
+      "title_ja": "不正アクセスで前倒しサ終の『チョコットランド』に新プロジェクト始動！ファンの声で約20年続いたMORPGが“新たな未来”へ",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "This decision was made thanks to the encouragement from fans who said, “Thank you” and “We want to play again.” Details such as what kind of project it will be and when it will be released have not yet been announced.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175576.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226076.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-a8b413",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Dead by Daylight\" Finally Fixes \"2B\" Collaboration Skin's \"Stocky\" Build—About Two Months After Release. In Response to User Feedback, the Latest Update Adjusts Her Face and Other Features",
+      "title_ja": "『Dead by Daylight』“ずんぐり”体型「2B」コラボスキンついに修正―実装から約2か月を経て。ユーザーの要望受け最新アプデで顔などを調整",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The \"2B\" Legendary Skin was introduced as part of the *NieR: Automata* collaboration that began in October 2026.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175571.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225951.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-a457cf",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Gashapon capsules transformed into figures! The second installment of the “Bread Thief” series joins the “Kapuchara” line of build-it-yourself figures.",
+      "title_ja": "ガシャポンのカプセルが、そのままフィギュアに！組み立て式の“カプキャラ”シリーズに「パンどろぼう」第2弾が登場",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The \"Kapuchara: Bread Thief 2\" Gashapon will go on sale starting in the fourth week of December 2026!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191948.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1814964.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-a3df51",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The “Another Eden” × “SaGa” collaboration launches on December 3! After completing the story, you’ll also be able to battle the Seven Heroes.",
+      "title_ja": "『アナザーエデン』×『サガ』コラボが12月3日より配信！ストーリークリア後には七英雄たちとのバトルも",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Another Eden\" is teaming up with the \"SaGa\" series!",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175563.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225892.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-9fe33f",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "The live-action movie \"Street Fighter: The Movie\" is now available for digital streaming on Amazon and other platforms! An 8-minute-plus clip from the dubbed version has also been released. While opinions on the screenplay are mixed, the casting and attention to detail make it worth a watch.",
+      "title_ja": "実写映画「ストリートファイター／ザ・ムービー」Amazonなどでデジタル配信開始！吹替版8分超の映像も公開。脚本に賛否もキャスティングと再現性は一見の価値アリ",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "A Game*Spark review described it as “a truly bizarre game where the visual resolution and the script’s depth were not proportional.”",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191949.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815053.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-9af57c",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "From Fighting Boards for Fighting Games to Controllers Compatible with PS5 and Nintendo Switch 2! Brook Gaming Reflects on 11 Years of Technology and Community [Game*Spark 20th Anniversary]",
+      "title_ja": "格ゲー用ファイティングボードからPS5・ニンテンドースイッチ2対応パッドへ！Brook Gamingが語る技術とコミュニティの11年【Game*Spark20周年】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In 2026, Game*Spark celebrated its 20th anniversary. To mark this milestone, we are presenting a special series that spotlights the companies that help drive the gaming industry forward every day, highlighting their journeys, their passion for games, and their visions for the future.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175570.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1223696.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-918b52",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "What if you were an adventurer in the Labyrinth City…? “Adventurers of the Labyrinth City,” a browser-based RPG featuring line-art dungeons and auto-exploration in the style of “1 in 8 Billion,” is now available.",
+      "title_ja": "もしもあなたが迷宮都市の冒険者だったら…？『80億分の1』ライク線画ダンジョンオート探索ブラウザRPG『迷宮都市の冒険者たち』公開中",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Witness the lives of adventurers from all walks of life.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175567.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225944.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-8c4db2",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The roguelike game \"KILLDOZER SIMULATOR,\" where you use an armored bulldozer to completely destroy the city, is now available!",
+      "title_ja": "装甲ブルドーザーで街を破壊しつくすローグライト『KILLDOZER SIMULATOR』配信！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Climb aboard the armored bulldozer known as the “Killdozer” and plow through the town to raze the buildings on your hit list to the ground.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175577.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225999.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-89b758",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "What does it mean that the story takes place two years after *Manosaba*!? Hiro Nikaido makes an appearance in the new ADV *Magical Girl: The Village of Customs*, which has us wondering about the timeline and alternate timelines—releasing on April 27, 2027.",
+      "title_ja": "『まのさば』の2年後が舞台ってどういうこと！？二階堂ヒロが登場し時系列や世界線が気になる新作ADV『魔法少女ノ因習村』2027年4月27日に発売",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Considering the order of release, will the story unfold from *The Streamer Girl’s Secret Account Labyrinth* to *The Magical Girl’s Village of Tradition*?",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175565.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225347.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-86505f",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Gundam\" Haro Becomes a Colorful Multi-Charm! Available in 7 colors, including a \"Navy\" version with a mustache, and on sale in Gashapon machines starting the third week of December.",
+      "title_ja": "「ガンダム」ハロがカラフルなマルチチャームに！ヒゲ付きの「ネイビー」など全7カラーで、ガシャポンにて12月第3週より発売",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The \"Mobile Suit Gundam Colorful Multi-Charm ~Haro~\" Gashapon will go on sale starting in the third week of December 2026!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191944.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1814982.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-75c6fe",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Dragon Ball\" Trunks and Gohan are being released as collectible figures in two forms each! The fourth installment of the \"SPIRITFLICKS\" series of compact prize figures.",
+      "title_ja": "「ドラゴンボール」トランクスと孫悟飯が、それぞれ2形態で立体化！コンパクトなサイズ感のプライズフィギュア「SPIRITFLICKS」第4弾",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"DRAGON BALL SPIRITFLICKS 04\" prize figures are scheduled to be released sequentially starting December 15!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191954.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1814899.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-6fa1dc",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Take-Two Issues New DMCA Takedown Notice Over Unauthorized PC Port of 'GTA 6'—Approximately 6,100 Repositories Disabled",
+      "title_ja": "『GTA6』無断でのPC移植を巡りテイクツーが新たなDMCA削除要請―約6,100件のリポジトリが無効化",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In one project, a developer even reported reaching the weekly usage limit for “Claude” provided by their employer.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175566.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225890.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-6eec4c",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "That \"Creation of the World\" Is Returning After 32 Years! PLAION, With \"Metro 2039\" Also on the Horizon, Talks About Its Passion for Bringing Games to Players [Game*Spark 20th Anniversary]",
+      "title_ja": "あの『天地創造』が32年ぶりに帰ってくる！『メトロ2039』も控えるPLAIONが語る、ゲームを届けることへの情熱【Game*Spark20周年】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In 2026, Game*Spark celebrated its 20th anniversary.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175573.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1221447.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-6a6a88",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Puppet Sunsun\" \"Winter Preparations\" BIG Plush Toys Are So Cute! Two designs—\"Sunsun\" with a red scarf and \"Nonon\" wearing a knit hat—will be available as prize items in the fourth week of December.",
+      "title_ja": "「パペットスンスン」“冬じたく” BIGぬいぐるみが可愛い！赤いマフラーの「スンスン」、ニット帽を被った「ノンノン」の2種が12月4週プライズ展開",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Puppet Sunsun: Winter Prep BIG Plush\" will be released as a prize starting in the fourth week of December!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191956.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1814937.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-666cc5",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "From *Danganronpa* to the localization of over 100 overseas games! Spike Chunsoft Talks About the History and Future of This “Unique Company” [Game*Spark 20th Anniversary]",
+      "title_ja": "『ダンガンロンパ』あり、海外ゲーム100タイトル以上のローカライズあり！スパイク・チュンソフトが語る「ユニークな会社」の歩みとこれから【Game*Spark20周年】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In 2026, Game*Spark celebrated its 20th anniversary. To mark this milestone, we are presenting a special series highlighting the journeys, passion for games, and visions for the future of the companies driving the gaming industry forward.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175575.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1223694.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-5ca20e",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "I Want Game Media to Become Like a “Well-Informed Neighborly Auntie.” AGM, Operator of PLAYISM and AUTOMATON, in 2019 [Game*Spark 20th Anniversary]",
+      "title_ja": "ゲームメディアは「事情通の近所のおばちゃん」になってほしい。PLAYISM・AUTOMATONを運営するAGMの19年【Game*Spark20周年】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In 2026, Game*Spark celebrated its 20th anniversary.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175568.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225007.webp",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-3fe238",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Hiro Joins the Fray, Wielding a Sword in the Second \"Manosaba\" Collaboration! He and Emma will appear in the PvE board game \"Astral☆Party\" starting December 8—Hiro and Emma make a great pair…",
+      "title_ja": "『まのさば』コラボ第2弾で剣を振るうヒロ参戦！PvEすごろく『アストラル☆パーティー』にエマも含めて12月8日より登場―ヒロエマの組みあわせがいい…",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In the first installment of September, Sherry and Hannah join the fray.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175572.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226019.png",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-3e3700",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "From a time when “gaming PCs” weren’t yet commonplace… Mouse Computer recounts the history of “G TUNE” and the challenges facing “NEXTGEAR” [Game*Spark 20th Anniversary]",
+      "title_ja": "「ゲーミングPC」がまだ一般的でなかった時代から…マウスコンピューターが語る「G TUNE」の歩みと「NEXTGEAR」の挑戦【Game*Spark20周年】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In 2026, Game*Spark celebrated its 20th anniversary.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175564.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1223717.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-37384e",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Blue Archive\" Update Delay: \"Sabotage Plot\" Claims \"Not True\"—Former Developers Refute Allegations, Escalating the Controversy? They Counter That the Documents Were \"Personal Notes Taken Outside of Work Hours\"; Remaining Developers Turned Things Around in the Final Chapter",
+      "title_ja": "『ブルアカ』アプデ遅延“サボタージュ計画”は「事実と異なる」―元開発陣が反論し泥沼化？資料は“業務時間外の個人メモ”と反論、残った開発陣は最終編で持ち直させた",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "In an internal announcement on December 1, NEXON Games claimed that former members of the development team had planned to delay updates to \"Blue Archive\" while they were still employed by the company.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175569.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1225953.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "game-202612021643-rss-2cc8c2",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Furyu’s Producer for the New “Bishoujo Souls-like” Game *ASTERCORD* Answers Questions Directly on X! We Welcome Your Feedback on Game Content, Pricing, and Development—Even Harsh Criticism",
+      "title_ja": "フリュー“美少女ソウルライク”新作『アスターコード／ASTERCORD』プロデューサーがXで質問に直接回答！ゲーム内容や価格、開発に関する厳しい意見も歓迎",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On the official X account for the new action game *ASTERCORD*, a new feature has launched where the producer directly answers questions from users.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191947.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815086.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-2a1c05",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Callsign - KEDR,\" a beautiful-girl RTS featuring Soviet-era motifs, is set for release on December 3! \"Xuesong,\" which has been generating buzz in China, is coming to Japan.",
+      "title_ja": "旧ソ連モチーフの美少女RTS『コールサイン - KEDR』12月3日にリリース決定！中国で話題を集めた『雪松』が日本上陸へ",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "A bishoujo RTS featuring a gritty sci-fi military setting inspired by the former Soviet Union and fully voiced in Russian will be released on December 3.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191943.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1814785.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-269ddc",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "The new \"Monster Hunter: World\" keychains are awesome! The lineup includes all 6 monster icons and all 14 Artia weapons.",
+      "title_ja": "『モンハンワイルズ』新作キーホルダーがクール！モンスターアイコン全6種、アーティア武器全14種がラインナップ",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Two new \"Monster Hunter: World\" keychains are now available!",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191955.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815073.png",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-0c90d7",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Three titles from the wildly popular \"Gal☆Gan\" gun-shooting series are now combined into one! A great-value package that includes DLC is set to be released.",
+      "title_ja": "モテモテガンシューティング『ぎゃる☆がん』シリーズ3作品がひとつに！DLCも収録したお得なパッケージが発売決定",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Gal☆Gan Switch Collection\" is set to be released on April 8, 2027! A limited edition will also be available, which includes a setting art book and a 6-disc soundtrack.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191951.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815098.png",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-0a5f19",
+      "categories": [
+        "game",
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Kirby: World Beyond\" May Be Nintendo's First Key Card Release!? With a file size of 9.6 GB, opinions are flying among gamers overseas.",
+      "title_ja": "『星のカービィ ワールドビヨンド』は任天堂発売で初のキーカードに！？容量は9.6GB、海外ゲーマーの間でさまざまな意見が飛び交う",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The new *Kirby* game will be Nintendo's first domestic release to use a key card for the boxed version.",
+      "source": {
+        "url": "https://www.inside-games.jp/article/2026/12/02/191952.html"
+      },
+      "tags": [
+        "inside-games-jp"
+      ],
+      "thumbnail": "https://www.inside-games.jp/imgs/p/-gem2APNTJ4d0Auzp-eLLG8LlgZ-YAQDAgEA/1815061.jpg",
+      "_source_id": "inside-games-jp"
+    },
+    {
+      "id": "game-202612021643-rss-0047c7",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "In a world without humans, robots clean up the trash that has taken over the Earth! The physics-based incremental game “SCRAPSCRAP” is now available—off to a “very well-received” start",
+      "title_ja": "人類がいなくなった世界でロボが地球を埋めつくすゴミを大掃除！物理演算インクリメンタル『SCRAPSCRAP』配信開始―“非常に好評”スタート",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "This is the latest title from the developers of the cooperative magic horror game *YAPYAP*, which also has a “Very Positive” rating on Steam.",
+      "source": {
+        "url": "http://www.gamespark.jp/article/2026/12/02/175574.html"
+      },
+      "tags": [
+        "game-spark"
+      ],
+      "thumbnail": "http://www.gamespark.jp/imgs/p/L_EqOfJ3V1TiFw6lWe7uo28LtgaNBQQDAgEA/1226012.jpg",
+      "_source_id": "game-spark"
+    },
+    {
+      "id": "figure-202612021643-rss-f12b93",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Arya from the anime \"RoshiDere\" is getting a figure in a cheongsam and bunny outfit! It will be released in June 2027 as part of the \"Melty Princess More\" series.",
+      "title_ja": "アニメ「ロシデレ」よりアーリャがチャイナドレス×バニー姿でフィギュア化！「Melty Princess More」で2027年6月発売",
+      "dates": {},
+      "description": "Megahouse will release the figure “Melty Princess More: ‘Alya-san Next Door, Who Sometimes Murmurs Sweet Notices in Russian’—Palm-Sized Alya” in late June 2027 for 11,000 yen. Pre-orders will begin on December 3 at 10:00 a.m.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2160822.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2160/822/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-ef3b59",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"Yuru Camp\" characters Nadeshiko Kakamigahara and Rin Shima are now available as prize figures from \"melffy,\" known for their soft, textured feel achieved through flocked finishes!",
+      "title_ja": "『ゆるキャン』各務原なでしこ＆志摩リンがフロッキー加工パーツを使用した、やわらかな質感が魅力の「melffy」からプライズフィギュア化！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Yuru Camp△ SEASON 4\" prize figures of Nadeshiko Kakamigahara and Rin Shima, featuring flocked details, are now available from \"melffy\"! #YuruCamp #FuryuPrizes",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3251517/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/511wulph46L._SL200_AA140_.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021643-rss-e15b3f",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"Fuchikoma,\" the beloved partner from Public Security Section 9 in \"Ghost in the Shell,\" is now available as a figure from VAKIT. Pre-orders begin on December 3 at 10:00 a.m.",
+      "title_ja": "「攻殻機動隊 THE GHOST IN THE SHELL」より公安9課の愛すべき相棒「フチコマ」がVAKITで立体化。12月3日10時より受注開始",
+      "dates": {},
+      "description": "Megahouse will release the \"VAKIT Platoon Ghost in the Shell: Fuchikoma 2-Man Cell Set\" plastic model kit in late April 2027. The price is 3,960 yen. Pre-orders will begin at 10:00 a.m. on December 3.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2160792.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2160/792/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-cf2edd",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "His cool gaze is amazing! “Genshin Impact” character Roen is here as a “PICCODO” chibi figure! The set includes a figure with a smiling expression and narrowed eyes, along with his weapon “Zaihan” and a medicine bottle! Pre-orders are now open at Rakuten Books!",
+      "title_ja": "クールな眼差しがステキ！『原神』ローエンがデフォルメドール「PICCODO」となって登場！目を細めてにっこり笑う表情、武器「災憾」や薬瓶なども付属！楽天ブックスで予約受付中！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Genshin Impact\" character Roen is making his debut as a chibi figure from \"PICCODO\"! Enjoy his cool smile, his beaming expression with narrowed eyes, and his heroic battle poses! Pre-orders are now open on Rakuten Books! #GenshinImpact",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3251704/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/6942630861191_l6lRKkcYjRoa745FkBCqhasNoLPoganh_xauWItZjb3Rr7mafKMNzcJMpX6tROnBs.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021643-rss-ba18ef",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "A heartwarming comedy about a train-shaped robot’s travels. The anime “Shinkalion Treds” begins streaming on December 11. “Shinkalion Treds” toys are scheduled to go on sale in the spring of 2027.",
+      "title_ja": "鉄道変形ロボットが旅するほのぼのコメディ。アニメ「シンカリオン トレッズ」が12月11日より配信開始シンカリオン トレッズ玩具は2027年春に発売予定",
+      "dates": {},
+      "description": "Takara Tomy will begin streaming the anime \"Shinkalion Treds\" on its official YouTube channel, \"Takara Tomy Channel,\" starting December 11.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161126.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/126/main_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-b146cc",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Pre-orders for the \"Revoltech Amazing Yamaguchi Spider-Man Ver. 2.0 EX\" action figure will begin on December 4",
+      "title_ja": "アクションフィギュア「リボルテック アメイジング・ヤマグチ　スパイダーマン Ver.2.0 EX」が12月4日に予約開始",
+      "dates": {},
+      "description": "Kaiyodo will begin accepting pre-orders for the action figure “Revoltech Amazing Yamaguchi Spider-Man Ver. 2.0 EX” starting at 12:00 p.m. on December 4. The figure is scheduled for release in August 2027 and will cost 12,100 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161156.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/156/main_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-acc72e",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "The second installment in the series, “PERIHAPI! Shoulder Hug. Hello Kitty and Friends PART.2,” will be released in December. New characters will also make their debut, with a total of 8 varieties in the lineup, including 2 secret varieties.",
+      "title_ja": "シリーズ第2弾「PERIHAPI! 肩ズンHug. Hello Kitty and Friends PART.2」12月に発売。新しい仲間たちも登場シークレット2種を含む全8種がラインナップ",
+      "dates": {},
+      "description": "Takara Tomy Arts will release the \"PERIHAPI! Shoulder Hug. Hello Kitty and Friends PART.2\" figurine series in December. The series consists of eight varieties, including two secret versions, and each figurine is priced at 1,870 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2156512.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2156/512/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-76310e",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "The ν Asurada AKF-0/G, which appeared in the ending scene of the OVA \"New Century GPX Cyber Formula SIN,\" has been brought to life as a 3D model in the \"Livery Edition.\"",
+      "title_ja": "OVA「新世紀GPXサイバーフォーミュラSIN」のエンディングシーンに登場したνアスラーダAKF-0/GをLivery Editionで立体化",
+      "dates": {},
+      "description": "Megahouse will release the car model “Variable Action: New Century GPX Cyber Formula SIN ν Asurada AKF-0/G SIN Ending Version -Livery Edition-” in late September 2027. The price is 19,800 yen. Orders will begin at 10:00 a.m. on December 3.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2160663.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2160/663/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-61c25c",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Kotobukiya Reveals Details on the \"Frame Arms Girl Bazeraldo Swimsuit Ver.\" Bishoujo Plastic Model Kit! Pre-orders Begin December 3",
+      "title_ja": "コトブキヤ、美少女プラモ「フレームアームズ・ガール バーゼラルド Swimsuit Ver.」の詳細情報公開！12月3日予約開始",
+      "dates": {},
+      "description": "Kotobukiya has released detailed information on the \"Frame Arms Girl Bazeraldo Swimsuit Ver.\" plastic model kit.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161232.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/232/011_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-569dac",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Kotobukiya's \"Frame Arms Girl Second Jive\" Plastic Model Kit Goes on Sale Today!",
+      "title_ja": "コトブキヤ、プラモデル「フレームアームズ・ガール セカンドジャイヴ」本日発売！",
+      "dates": {},
+      "description": "Kotobukiya will release the \"Frame Arms Girl Second Jive\" plastic model kit on December 2. The price is 9,900 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2160643.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2160/643/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-310f8d",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"A Certain Youthful Pig-Boy Doesn't Dream of Dear Friends\": Onkyo has released collaboration wireless earbuds featuring a total of 54 newly recorded voice clips from Mai and Miori! A charger and other merchandise are also available!",
+      "title_ja": "『青春ブタ野郎はディアフレンドの夢を見ない』麻衣＆美織の新規録り下ろしボイスを計54ワード搭載したコラボワイヤレスイヤホンがオンキヨーから登場！充電器とグッズも販売！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Onkyo has released wireless earbuds featuring 27 newly recorded voice phrases each from Mai Sakurajima and Miori Mito—for a total of 54 phrases—in a single model, based on the theatrical anime *A Youthful Pig-Boy Doesn’t Dream of a Dear Friend*! The company is also releasing a wireless charger equipped with voice guidance and other products! #Aobuta #Onkyo",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3252506/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2027/01/101_jJx5pqBUXnPcaJBGobaZFCEIbebLnf6O_jdFk9pBFUPmbtYFSBegeSnQwanslkIBy-440x201.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021643-rss-23ab32",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Tamiya's \"1/48 Grumman F-14B Tomcat Tractor Towing Set\" plastic model kit is scheduled for release around January 30, 2027.",
+      "title_ja": "タミヤ、プラモデル「1/48 グラマン F-14B トムキャット トラクター牽引セット」が2027年1月30日ごろに発売",
+      "dates": {},
+      "description": "Tamiya will release the \"1/48 Grumman F-14B Tomcat Tractor Towing Set\" plastic model kit around January 30, 2027. The price is 10,780 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161096.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/096/main_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-1b55ca",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "The \"Yggdrasis Garm Ripper Avalanche\" plastic model kit from \"Megami Devices\" goes on sale today!",
+      "title_ja": "「メガミデバイス」よりプラモデル「ユグドラシス ガルム・リッパー アヴァランチ」本日発売！",
+      "dates": {},
+      "description": "Kotobukiya will release the \"Yggdrasil Garm Ripper Avalanche\" plastic model kit on December 2. The price is 7,920 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2160645.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2160/645/001_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-1a32d7",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "[Zoids] Cockpit Mechanism Revealed for \"RMZ-029 Elefander\" Action Plastic Model Kit",
+      "title_ja": "【ゾイド】アクションプラモデル「RMZ-029 エレファンダー」のコックピットギミックが公開",
+      "dates": {},
+      "description": "Takara Tomy's \"T-SPARK\" hobby label, which targets a high-end audience, has unveiled the cockpit mechanism of its action model kit, the \"RMZ-029 Elefander.\"",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161231.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/231/main_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-1510e3",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Re-Ment to Release Miniature Sets “Kirby Dreamy Dome” and “Terrarium Collection: Pokémon Living in Nature” in Spring 2027",
+      "title_ja": "リーメント、ミニチュア「Kirby Dreamy Dome」、「Terrarium Collection 自然と暮らすポケモンたち」が2027年春に発売",
+      "dates": {},
+      "description": "Re-Ment will release the miniature sets “Kirby Dreamy Dome” and “Terrarium Collection: Pokémon Living in Nature” in the spring of 2027.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161189.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/189/sub1_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-14944b",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"Panda's Hole: Miniature Cats SPECIAL COLOR Ver.\" [Exclusive Gacha Photos] Tiny cats hiding in everyday items are back in new color schemes",
+      "title_ja": "「パンダの穴 ミニチュアねこ SPECIAL COLOR Ver.」【ガチャ撮り下ろし】身近なアイテムに潜む小さな猫たちが、新たなカラーリングで登場",
+      "dates": {},
+      "description": "Takara Tomy Arts has released the “Panda’s Hole: Miniature Cat SPECIAL COLOR Ver.” gacha, available since late November. This is a re-release of the “Miniature Cat” series, which debuted in September 2024, featuring new color schemes. The series is characterized by its whimsical world where tiny cats are hidden among everyday items such as mints, paint, and spoons.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/special/2159603.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2159/603/1_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-084d31",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "The \"Porsche 911 Carrera RS 2.7\" from Tamiya's \"Click Lock 1/24 Car Model Series\" is coming soon! Scheduled for release around January 23, 2027.",
+      "title_ja": "タミヤの「クリックロック 1/24 カーモデルシリーズ」より「ポルシェ 911カレラ RS 2.7」が登場！2027年1月23日ごろ発売",
+      "dates": {},
+      "description": "Tamiya will release the \"1/24 Porsche 911 Carrera RS 2.7 (Red/White)\" plastic model kits around January 23, 2027. The price for each kit is 3,960 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161106.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/106/011_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021643-rss-00dc4f",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "X-Plus to Release \"Real Master Collection: Spectroman (Type B)\" Figure in February 2027! The use of poly material allows for sharp detailing.",
+      "title_ja": "エクスプラス、フィギュア「リアル・マスター・コレクション スペクトルマン(Bタイプ)」2027年2月発売!　ポリ素材の採用によりシャープに表現",
+      "dates": {},
+      "description": "Explus will release the \"Real Master Collection Spectroman (Type B)\" figure on its online store, \"Shonen Rick,\" in February 2027. The price is 30,800 yen.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2161154.html"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2161/154/at_01_l.jpg",
+      "_source_id": "hobby-watch"
+    },
+    {
+      "id": "figure-202612021642-rss-cf1962",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Check out their dynamite bodies and angelic and mischievous outfits! Lucy and Erza from “FAIRY TAIL 100” are getting their own prize figures from FURYU!",
+      "title_ja": "ダイナマイトボディと天使＆小悪魔風衣装に注目！『FAIRY TAIL 100』ルーシィ、エルザがフリューからプライズフィギュア化！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"FAIRY TAIL 100 YEARS QUEST\": Lucy and Erza are getting their own prize figures from FURYU's \"BiCute Pure\" and \"BiCute Dark\" series! #FairyTale #FURYUPrizes",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3251518/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/51TqN5sb1EL._SL200_AA140_.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-c7bf90",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "You'll be mesmerized by her toned physique! \"Collapse: Star Rail\" Aventurine—Summer Playing in the Waves—is now available as a 1/7 scale figure! Pre-orders are now being accepted at Rakuten Books!",
+      "title_ja": "引き締まった身体に見惚れる！『崩壊：スターレイル』アベンチュリン・波と戯れる夏が1/7スケールフィギュア化！楽天ブックスで予約受付中！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "From *Hollow: Star Rail*, Aventurine—\"Summer Playing in the Waves\"—is here as a 1/7 scale figure! Her charming look features a semi-transparent, pearlescent shirt worn in a casual, relaxed style! Now available for pre-order on Rakuten Books! #StarRail",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3251613/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/6942630854056_1_3_p1rhsf5ZAWSEUvDGhgHmKL5WMuEBIsCV_-o8hsXoB0O0BR6RqGI2wFpyw0CBFPwuC.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-ab9a6a",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Those long, slender legs are irresistible! An “Azur Lane” Chapaev figure in the “Melodia of the White Cavalry” outfit is now available! Pre-orders are now being accepted at Rakuten Books!",
+      "title_ja": "すらりと伸びた脚がたまらない！『アズールレーン』チャパエフが着せ替え「白騎兵のメロディヤ」の姿でフィギュア化！楽天ブックスで予約受付中！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "From *Azur Lane*, Chapaev is getting a figure in her “Melodia of the White Cavalry” outfit! Packed with highlights, including her slender, beautiful legs and the translucent high heels perched on her toes! Now available for pre-order on Rakuten Books! #AzurLane",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3252617/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/6971995423560_sZNq7MqKLaReeDVMst9hFJH1hSVxgRNt_qGePtkU5NhKzswN_arLTBXF0otfODNHA.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-9034fd",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "A bold reimagining of Son Goku as a beautiful young woman! Introducing the 1/12-scale articulated figure “Journey to the West Princess” Son Goku, featuring a lively expression and a healthy physique! Pre-orders are now being accepted at AmiAmi.",
+      "title_ja": "あの孫悟空を大胆に美少女化！元気いっぱいな表情や健康的ボディが魅力的な1/12スケール可動フィギュア「西遊姫」孫悟空が登場！あみあみにて仮予約受付中",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The beloved Sun Wukong, reimagined as a beautiful young girl! From the 1/12 scale articulated figure series “Journey to the West Princess,” here comes Sun Wukong with her adorable, energetic expression! Pre-orders are now being accepted at AmiAmi. #ArticulatedFigure",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3253260/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/FIGURE-212393_02_2WVC7JzGK2kfS4g9boQfhjRZozJaeCRh_e5Nr0AagzkrscrlgrZjqelWXCJHaCy2S.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-7bc110",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"When the Seagulls Cry\": Beatrice to Be Released as a POP UP PARADE L-Size Figure! Prototype Revealed!",
+      "title_ja": "『うみねこのなく頃に』ベアトリーチェがPOP UP PARADE L sizeにてフィギュア化決定！原型が公開！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "A Beatrice figure from the \"When the Seagulls Cry\" series in the POP UP PARADE L Size line has been announced, and the prototype has been revealed! #WhenTheSeagullsCry",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3252596/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://m.media-amazon.com/images/I/B1p9tVexytS._SL200_AA140_.png",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-0a7b72",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "The second series of miniatures based on \"ROBOT Spirits: Mobile Suit Gundam\" items is now available in Gashapon! The set includes the Strike Gundam, Aegis Gundam, Gouf, and Char's Custom Z'Gok!",
+      "title_ja": "「ROBOT魂 機動戦士ガンダム」のアイテムを再現したミニチュア第2弾がガシャポンに登場！ストライクガンダム、イージスガンダム、グフ、シャア専用ズゴックを収録！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The second installment of the miniature collection that faithfully recreates “ROBOT Spirits: Mobile Suit Gundam” items—complete with their original packaging! This set includes four types: Strike Gundam, Aegis Gundam, Gouf, and Char’s Custom Z’Gok! #Gundam #CapsuleToys",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3251029/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/1000262026_1_dRf4qDf2U_2BlVDaaXHFHZxn24YeKeO3_MSFs2xPh-jAOPgKaoyPbFPfzBGLEyc5o.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "figure-202612021642-rss-084d9d",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "Be captivated by her toned physique! “SAMURAI SPIRITS (2019)” Mina Makagami is now available as a 1/6-scale figure, based on an arrangement by Nidy-2D-!",
+      "title_ja": "鍛え上げられた身体に魅了される！『SAMURAI SPIRITS（2019）』真鏡名ミナがNidy-2D-氏によるアレンジで1/6スケールフィギュア化！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"SAMURAI SPIRITS (2019)\"—Mina Makagami is being released as a figure, reimagined by illustrator Nidy-2D-! The limited edition includes a B3-sized cross-poster featuring the original illustration that served as the basis for the figure! #SAMURAISPIRITS",
+      "source": {
+        "url": "https://hobby.dengeki.com/news/3252887/"
+      },
+      "tags": [
+        "hobby",
+        "figure",
+        "model-kit"
+      ],
+      "thumbnail": "https://hobby.dengeki.com/ss/hobby/2026/12/10_vvA7gOJ0NAmrbWFHQgtnpxJJAfAk4lBK_1QFZRG--eZPZzz1iaDyYwdwPd4aOBRqU.jpg",
+      "_source_id": "dengeki-hobby"
+    },
+    {
+      "id": "cosplay-202612021642-rss-d91971",
+      "categories": [
+        "cosplay",
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"Cozy Bright Holidays\" merchandise from Nijisanji is here! Sales begin on Wednesday, December 2, 2026, at 6:00 PM!",
+      "title_ja": "にじさんじから「Cozy Bright Holidays」グッズが登場！2026年12月2日(水)18時から販売開始！",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Article Updated: December 2, 2026 Sales of “Cozy Bright Holidays” merchandise will begin at 6:00 PM on Wednesday, December 2, 2026! Kou Uzuki, Yotsuba Umi, Natsume Kurusu, Saki Sasaki, and Jo [...], members of the VTuber group “Nijisanji” [&#8230;]\nThe post “Cozy Bright Holidays” Merchandise from Nijisanji Is Here! Sales Begin at 6:00 PM on Wednesday, December 2, 2026! first appeared on Cospot media.",
+      "source": {
+        "url": "https://cospot-media.com/press/49641/"
+      },
+      "tags": [
+        "cospot-media-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/12/22a8eb51d2b03292ba4f00bce3111873-1.jpeg",
+      "_source_id": "cospot-media-com"
+    },
+    {
+      "id": "cosplay-202612021642-rss-781d1b",
+      "categories": [
+        "cosplay"
+      ],
+      "status": "active",
+      "title": "\"BROWN HOUR,\" from the \"LILMOON\" line of contact lenses featuring model Momoka Nanbu, is released today as part of the 0.03 mm ultra-thin \"ZERO\" series.",
+      "title_ja": "南部桃伽さんイメージモデルカラコン『LILMOON（リルムーン）』0.03㎜薄型レンズZEROシリーズより、「BROWN HOUR」が本日発売",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "Article Updated: December 1, 2026 PIA Co., Ltd. (Headquarters: Shinagawa-ku, Tokyo; Representative Director: Hiromichi Mihara) has released a new product from the “LILMOON” colored contact lens brand—featuring brand ambassador Momoka Nanbu—specifically from the 0.03 mm ultra-thin “ZERO” series, available in Japan [&#8230;]\nThe post “BROWN HOUR” from the “LILMOON” 0.03 mm Ultra-Thin ZERO Series, featuring brand ambassador Momoka Nanbu, goes on sale today first appeared on Cospot media.",
+      "source": {
+        "url": "https://cospot-media.com/press/49616/"
+      },
+      "tags": [
+        "cospot-media-com"
+      ],
+      "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/12/22a8eb51d2b03292ba4f00bce3111873.jpeg",
+      "_source_id": "cospot-media-com"
+    },
+    {
+      "id": "cosplay-202612021642-rss-131e36",
+      "categories": [
+        "cosplay"
+      ],
+      "status": "active",
+      "title": "[What Is \"Nammono (nmmn)\" Cosplay?] Explaining Its Meaning, Origins, and Things to Keep in Mind! A Guide for Cosplayers at the Trending \"VIVANT\" and Tokyo Comic Con 2026",
+      "title_ja": "【ナマモノ（nmmn）コスプレとは？】意味や由来、注意点を解説！話題のVIVANT・東京コミコン2026のコスプレ参考に",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Have you ever come across the term “Namamono (nmmn)” on social media? It sounds a bit like food, but it’s actually a fan term commonly used in the worlds of cosplay and fan fiction. In 2026, the sequel to the drama “VI [&#8230;]” aired…\nThe post [What Is “Namamono (nmmn)” Cosplay?] Explaining Its Meaning, Origin, and Points to Keep in Mind! A Reference for Cosplay at the Trending VIVANT and Tokyo Comic Con 2026 first appeared on Cospot media.",
+      "source": {
+        "url": "https://cospot-media.com/how-to-cosplay/49101/"
+      },
+      "tags": [
+        "cospot-media-com",
+        "cosplay"
+      ],
+      "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/12/20261202_howto_01.jpg",
+      "_source_id": "cospot-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-f99ed1",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Rumors surfaced that \"the graphics might have gotten worse\" following the \"GTA 6\" update, but they were immediately debunked upon verification. It was all in people's heads.",
+      "title_ja": "『GTA6』アプデで「グラフィックが劣化したかも」との噂が持ち上がるも、検証で即否定される。気のせい",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Digital Foundry, a tech media outlet known for its technical analysis of games, is conducting its own investigation.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482135/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482135-header.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-f08206",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Official Announcement of the \"Beautiful Girl Malware-Fighting Roguelike\" *\"There's No Way My Ransomware Could Be This Cute!?\"*: Teach that ransomware—which constantly taunts and gets in your way—a lesson with mind-blowing synergies.",
+      "title_ja": "美少女マルウェア撃退ローグライク『うちのランサムウェアがこんなに可愛いわけがない！？』正式発表。煽りまくり邪魔しまくりのランサムウェアちゃんを、ぶっ壊れシナジーで“わからせる”",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On December 1, publisher Top Hat Studios announced that it will release the deck-building roguelike game *There’s No Way Our Ransomware Could Be This Cute!*, developed by The Seppuku Commission, in 2027.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481983/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2016/09/taijiro-yamanaka-250-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-e442fa",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Subnautica 2\" Is Seeing a Resurgence in Popularity Thanks to Its First Major Update. Explore a Huge New Area Covered in Tar by \"Beating It Up\" with New Mechs—and the Leviathan Is More Terrifying Than Ever",
+      "title_ja": "『サブノーティカ2』に初大型アプデで人気再燃中。タールまみれの巨大新エリアを新型メカで“殴って”探索、リヴァイアサンはより恐ろしく",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 2, Unknown Worlds Entertainment released the version 2.0 update for *Subnautica 2*, titled “Tar Trek.” Many players have already flocked to the game.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482091/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/05/markup_1000001211-1-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-e3cdd2",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Kirby: World Beyond\" is set for release on March 4 next year. A brand-new game where you use Copy Abilities to explore a \"desolate world.\"",
+      "title_ja": "『星のカービィ ワールドビヨンド』来年3月4日発売へ。コピー能力で「荒廃した世界」を駆けめぐる完全新作",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On December 1, Nintendo announced that *Kirby: World Beyond* will be released on March 4, 2027.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-482065/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2022/01/261fb30e148f01d8a7b7752437b9edb5-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-d27e22",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Chaos Zero Nightmare\" Implements Its First Co-op Mode in the Latest Update. Players Join Forces but Compete for Gear in a Collaborative Campaign That Balances Strength and Friendship",
+      "title_ja": "『カオスゼロナイトメア』最新アプデで初の協力プレイモード実装。力はあわせるけど装備は取り合い、強さと友情を天秤にかける連合作戦",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 2, Smilegate released Chapter 3 of Season 5 of \"Galactic Disaster\" in *Chaos Zero: Nightmare*.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482182/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/02/01aaacb3916901d2d30a55c75662e7f39c2f7d7b63-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-cd44d4",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The cooperative multiplayer ghost-hunting horror game *Phasmophobia* is set to release its next major update on December 8. The original map, “42 Edgefield Road,” is getting a major overhaul, and while it’s packed with new features, you’ll have to wait until the update launches to find out more.",
+      "title_ja": "協力マルチ対応幽霊調査ホラー『Phasmophobia』次期大型アプデ12月8日配信へ。初期マップ「42 Edgefield Road」が大改修、新要素たっぷりだけどアプデしてからのお楽しみ",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 2, Kinetic Games announced that the next major update for the psychological horror game *Phasmophobia* will be released on December 8 (local time).",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482115/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2016/09/taijiro-yamanaka-250-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-b4823a",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Kirby: World Beyond\" is the first Nintendo title to feature \"Key Cards.\" As with \"Poko a Pokémon\" and other titles, a download is required even for the physical version.",
+      "title_ja": "『星のカービィ ワールドビヨンド』は任天堂タイトル初の「キーカード」採用作品に。『ぽこ あ ポケモン』などと同じくパッケージ版でもDL必須",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "*Kirby: World Beyond* will be the first title sold by Nintendo in Japan to feature \"key cards.\"",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-482074/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2022/01/261fb30e148f01d8a7b7752437b9edb5-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-83aad1",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Dark Fairy Tale Bullet Hell Action Game \"Dream of Limbo\" Officially Announced, Set for Release Next March. \"Umbrella Dive\" Combines Offense and Defense to Withstand Fierce Enemy Attacks",
+      "title_ja": "ダークメルヘン弾幕アクション『ドリーム・オブ・リンボ』正式発表、来年3月リリースへ。敵の猛攻をしのぐ攻防一体“傘ダイブ”",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "KOMODO has officially announced *Dream of Limbo*, developed by Dream Yarn Studio, and stated that it will be released in March 2027. The game is a 2D bullet-hell action game.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482087/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2023/08/photo_takenaka-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-7fbc70",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "“Ryn -The Thread of Life-,” a 3D exploration action game featuring a “rough-around-the-edges” stuffed animal girl, has been officially announced. Armed with “magical scissors,” she’ll cut through both enemies and fate.",
+      "title_ja": "“ガラ悪め”ぬいぐるみ少女の3D探索アクション『Ryn -生命の糸-』正式発表。“魔法のハサミ”を携えて、敵も運命もぶった切る",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On December 1, Top Hat Studios announced that *Ryn: The Thread of Life*, developed by Innombrable, is scheduled for release in 2027.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481989/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/05/markup_1000001211-1-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-667500",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Ballistic.exe,\" a Steam shooting sim with ultra-detailed ballistics calculations, is set to launch on March 12 next year. It’s incredibly challenging and requires everything to be done manually—you even have to account for the Earth’s rotation when aiming.",
+      "title_ja": "Steamの細かすぎる弾道計算射撃シム『Ballistic.exe』来年3月12日配信へ。やたらシビアで全部手作業、“地球の自転”まで考慮して狙う",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 2, Kwalee announced that it will begin distributing \"Ballistic.exe,\" developed by Tic Tac Toe Digital, on March 11, 2027.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482124/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2025/11/IMG_8528-150x150.jpeg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-649f08",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The Game Awards’ iconic “Flute Guy” is set to return this year. This legendary performer, known for his dynamic, breathtaking performances and his mastery of a mysterious instrument, is sure to draw attention once again.",
+      "title_ja": "The Game Awards名物の“フルート男”、今年も参戦決定。ダイナミック圧巻パフォーマンス、謎楽器捌きも注目浴びた名物奏者",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "It appears that Pedro Eustache, known as the \"Flute Guy,\" will be appearing once again at The Game Awards 2026.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261202-482111/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2023/08/photo_takenaka-150x150.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-6277f1",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The roguelike Metroidvania game “Blood Breaker: The Witch’s Labyrinth,” featuring a beautiful vampire heroine, is set for release next July. Inspired by “Castlevania,” it features action where you devour enemies rather than kill them.",
+      "title_ja": "ローグライト吸血美少女メトロイドヴァニア『ブラッドブレーカー：魔女の迷宮』来年7月発売へ。『悪魔城ドラキュラ』インスパイア、殺さず喰らうアクション",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On December 1, Soft Source announced that it will begin streaming \"Bloodbreaker: Labyrinth of the Witch,\" produced by Phoenix Up! Media, in July 2027.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481996/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2025/11/IMG_8528-150x150.jpeg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-5eabb9",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "A major update has arrived for the “JRPG” card battle game *Dark Cards of Candlewood*, featuring “two cards in hand.” With the card pool doubling to 220 cards, combo strategies are expanding even further.",
+      "title_ja": "「手札2枚」のカードバトル“JRPG”『Dark Cards of Candlewood』デモ版に大型アプデ到来。カード220枚に倍増でさらに広がるコンボ戦略",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 1, Joystick Ventures began distributing a new demo version of *Dark Cards of Candlewood*, developed by Lunoland.",
+      "source": {
+        "url": "https://automaton-media.com/articles/newsjp/20261201-481862/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2025/11/IMG_8528-150x150.jpeg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-34f68e",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "I tried assigning those “quietly tedious out-of-game tasks” in the MMORPG *AION2* to my *Stream Deck*. Now I can access both the walkthrough site and Discord with a single button press—it’s incredibly convenient.",
+      "title_ja": "MMORPG『AION2』で“地味に面倒なゲーム外の操作”を、「Stream Deck」に押し込んでみた。攻略サイトもDiscordも、ワンボタンで呼び出す徹底快適化",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Precisely because MMOs offer so many things to do and so many ways to play, there are plenty of opportunities for Stream Deck to shine by making non-game controls clear and simple.",
+      "source": {
+        "url": "https://automaton-media.com/articles/reportjp/20261202-482101/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482101-header.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021641-rss-1f9160",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Furyu’s new roguelike action game, *Crime Light*, is endearing precisely because it doesn’t go as planned. You’ll be tossed around by the poker game, your heart will be torn apart by the story, and the girls’ smiles will bring a tear to your eye.",
+      "title_ja": "フリューの新作ローグライクACT『クライムライト』は、思い通りにならないから愛おしい。ポーカーに振り回され、シナリオに心をえぐられ、少女たちの笑顔でちょっと泣く",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On December 1, Furyu released the Steam version of *Crymelight*. The game combines roguelike action—where poker mechanics enable a wide variety of character builds—with a story featuring young girls that is both fantastical and painfully poignant.",
+      "source": {
+        "url": "https://automaton-media.com/articles/reportjp/20261202-482141/"
+      },
+      "tags": [
+        "automaton-media-com"
+      ],
+      "thumbnail": "https://automaton-media.com/wp-content/uploads/2026/12/20261202-482141-header.jpg",
+      "_source_id": "automaton-media-com"
+    },
+    {
+      "id": "game-202612021640-rss-df407b",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Tear off human limbs and toss them into a mysterious “living hole.” The cooperative horror action game “We Need More GUTS” has launched its Steam store page.",
+      "title_ja": "人間の手足をもぎ取り，謎の“生きた穴”に放り込む。協力ホラーアクションゲーム「We Need More GUTS」，Steamストアページを公開",
+      "dates": {},
+      "description": "StoneWellGames today (December 2, 2026) unveiled the Steam store page for its new PC game, “WeNeedMoreGUTS.” This cooperative horror game features tiny aliens who steal humans’ limbs and household items to feed them to the “Living Hole.” The game is scheduled for release sometime in 2027, and Japanese is listed among the supported languages.",
+      "source": {
+        "url": "https://www.4gamer.net/games/063/G106315/20261202025/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/063/G106315/20261202025/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-c0d3aa",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The mystery adventure game \"Psycho Mystery Series Vol. 11: 'The Flaming Soul of Shishin Island'\" will be released on Switch on December 3. A series of murders inspired by nursery rhymes takes place on a remote island.",
+      "title_ja": "推理ADV「サイコミステリー・シリーズ Vol.11『死屍神島の焔魂』」，12月3日にSwitchで発売。孤島で，わらべ唄になぞらえた連続殺人が起こる",
+      "dates": {},
+      "description": "G-MODE announced today that it will release the Switch game “G-MODE Archives + Psycho Mystery Series Vol. 11: ‘The Flaming Soul of the Island of the Dead God’” on December 3. This title is a re-release of a mystery adventure game originally released for feature phones in 2007. A series of murders, modeled after “children’s nursery rhymes,” takes place on a remote island.",
+      "source": {
+        "url": "https://www.4gamer.net/games/062/G106299/20261202014/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/062/G106299/20261202014/SS/010.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-9b1eed",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Behind the Success of the Focus App “gogh”: The Real Story of How the Development Team Achieved 90,000 Wishlist Entries and 400,000 Downloads Without a Dedicated Marketing Team [IDC2026]",
+      "title_ja": "作業集中アプリ「gogh」のヒットの裏側。マーケティング専任ゼロでウィッシュリスト9万件＆40万本を達成した開発のリアル［IDC2026］",
+      "dates": {},
+      "description": "At “IDC2026,” held on November 28, 2026, a presentation titled “Behind the Scenes of ‘gogh: Focus with Your Avatar’” was given. The presentation covered how ambr, which began in the VR space, created “gogh,” as well as the company’s expansion from mobile to Steam and the strategies employed in development and marketing.",
+      "source": {
+        "url": "https://www.4gamer.net/games/855/G085573/20261202012/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/855/G085573/20261202012/SS/002.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-94de75",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Douse fire with water, and set water ablaze. In a world where every phenomenon is recorded in text, the RPG “ALL ADRIFT”—where you perform “surgery” on reality, history, and the very laws of the universe—is now available as a demo.",
+      "title_ja": "火を濡らし，水を燃やす。あらゆる事象が文章で記された世界で，現実や歴史，宇宙の法則そのものを手術するRPG「ALL ADRIFT」，体験版配信開始",
+      "dates": {},
+      "description": "South Korean developer Vittgen has begun distributing a demo version of its new game, “ALLADRIFT,” on Steam. This “cosmic surgery RPG” allows players to rewrite the text that defines all phenomena in the universe, thereby altering reality, history, and even the laws of the universe themselves.",
+      "source": {
+        "url": "https://www.4gamer.net/games/964/G096475/20261202024/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/964/G096475/20261202024/SS/002.png",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-7a1f34",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Chocotto Land\" Launches New Project: \"RE: Chocotto Land (Tentative Title)\"",
+      "title_ja": "「チョコットランド」の新プロジェクト「RE:チョコットランド（仮）」始動",
+      "dates": {},
+      "description": "Today (December 2, 2026), Hange announced the launch of \"RE: Chocotto Land\" (tentative title), a new project under the \"Chocotto Land\" brand.",
+      "source": {
+        "url": "https://www.4gamer.net/games/035/G003547/20261202029/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/035/G003547/20261202029/SS/002.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-765c49",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Hordeguard: Winds of the North\" Begins Its Second Public Playtest. An action-strategy game where you defend a Viking village from hordes of enemies.",
+      "title_ja": "「Hordeguard: Winds of the North」，第2回公開プレイテスト開始。ヴァイキングの村を敵の大群から守るアクションストラテジー",
+      "dates": {},
+      "description": "Daedalic Entertainment and Black Deer Games have launched the second public playtest for “Hordeguard: Winds of the North” on Steam. In this action-strategy game where players defend a Viking village, sudden raids now occur even during exploration, and players can issue orders to soldiers to follow or defend.",
+      "source": {
+        "url": "https://www.4gamer.net/games/063/G106301/20261202013/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/063/G106301/20261202013/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-7376c6",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Project ZETA,\" an arena TPS featuring 3 players per team across 4 teams battling simultaneously, has released the patch notes for the 3rd GCT. Testing begins on December 3 at 8:00 PM.",
+      "title_ja": "3人×4チームが同時に戦うアリーナTPS「Project ZETA」，第3回GCTのパッチノートを公開。テスト開始は12月3日20：00",
+      "dates": {},
+      "description": "On December 1, 2026, KRAFTON released the patch notes for the third global community test of “Project ZETA,” currently under development by NIRVANANAStudio. The test will run from 8:00 p.m. on December 3 to 8:00 p.m. on December 8, Japan Standard Time.",
+      "source": {
+        "url": "https://www.4gamer.net/games/691/G069145/20261202022/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/691/G069145/20261202022/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-6b0177",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Ragnarok: Adventures\" Sets New Official Launch Date for December 9. An easy-to-play auto-battle RPG in the \"Ragnarok Online\" series",
+      "title_ja": "「ラグナロク：アドベンチャーズ」，新たな正式サービス開始日が12月9日に決定。手軽に遊べる「ラグナロクオンライン」シリーズのオートバトルRPG",
+      "dates": {},
+      "description": "GungHo Online Entertainment announced today that it will launch the official service for the smartphone RPG \"Ragnarok: Adventures\" on December 9, 2026. This title is an auto-battle RPG based on the \"Ragnarok Online\" MMORPG series.",
+      "source": {
+        "url": "https://www.4gamer.net/games/033/G103301/20261202008/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/033/G103301/20261202008/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-5d70b7",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"LOP: Whitefall,\" a physics-based 2D action game featuring a floppy-eared rabbit that wreaks havoc on the terrain, is holding a limited-time playtest",
+      "title_ja": "垂れ耳ウサギが地形を破壊しまくる物理演算2Dアクション「LOP: Whitefall」，期間限定プレイテストを開催",
+      "dates": {},
+      "description": "Today (December 1, 2026), TUStudio launched a limited-time playtest on Steam for its upcoming title, “LOP: Whitefall.” The playtest will run through December 10. The game is a 2D side-scrolling action title featuring meticulously crafted physics-based terrain destruction and battles against enemies.",
+      "source": {
+        "url": "https://www.4gamer.net/games/062/G106288/20261202011/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/062/G106288/20261202011/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-5b0fcd",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Genshin Impact\" will stream the trailer for Version 7.3, \"The World She Loves,\" starting at 9:00 p.m. on December 4. Anastasia (voiced by Haruka Tomatsu) appears in the center of the thumbnail.",
+      "title_ja": "「原神」，Ver.7.3「彼女が愛する世界」予告番組を12月4日21：00から配信。サムネイルの中央にはアナスターシャ（CV：戸松 遥）の姿が",
+      "dates": {},
+      "description": "HoYoverse announced today that it will stream a preview program for Version 7.3 of the open-world RPG \"Genshin Impact,\" titled \"The World She Loves,\" on its official YouTube channel starting at 9:00 PM on December 4. While the program's content remains unknown, the thumbnail features Anastasia (voiced by Haruka Tomatsu) in the center.",
+      "source": {
+        "url": "https://www.4gamer.net/games/486/G048621/20261202017/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/486/G048621/20261202017/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-54f4a2",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"MARVEL SNAP\" Reveals Details on a New Season Inspired by the Movie \"Avengers: Doomsday.\" Cards with Different Abilities Depending on Whether They're in the Front or Back Rows Are Introduced",
+      "title_ja": "「MARVEL SNAP」，映画「アベンジャーズ／ドゥームズデイ」をモチーフにした新シーズン情報を公開。前列と後列で能力が変わるカードが登場",
+      "dates": {},
+      "description": "On November 30, 2026, SecondDinner revealed details about the new season of the digital card game “MARVELSNAP,” titled “Doomsday: Unleashed.” The update introduces “Duo Cards,” which feature two heroes on a single card and activate different abilities depending on the row in which they are placed.",
+      "source": {
+        "url": "https://www.4gamer.net/games/632/G063282/20261202021/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/632/G063282/20261202021/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-4e61d3",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "How to Discover and Showcase the Appeal of Indie Games: A Report on a Roundtable Discussion Where Five Major Game Media Outlets Shared Their Approaches to Content Distribution and Article Writing [IDC2026]",
+      "title_ja": "インディーゲームの魅力をどう見つけ，どう届けるのか。主要ゲームメディア5媒体が情報発信や記事作りの考えを語った座談会をレポート［IDC2026］",
+      "dates": {},
+      "description": "Game media don’t just rely on press releases. Casual comments made by developers on social media and minor events following a game’s release can also serve as angles for articles. Here’s a report on a session at IDC2026 where five game media outlets discussed how to convey the appeal of indie games.",
+      "source": {
+        "url": "https://www.4gamer.net/games/991/G999104/20261201030/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/991/G999104/20261201030/SS/009.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-358a6e",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "The Pokémon stream, details of which were unknown, turned out to be information about the \"Poko a Pokémon Expansion Pass.\" A special video will be released today at 11:00 PM.",
+      "title_ja": "ポケモン，詳細不明の配信は「ぽこ あ ポケモン エキスパンションパス」の情報だった。特別映像を本日23：00に公開",
+      "dates": {},
+      "description": "Pokémon will release a special video for the second installment of the \"Pokoa Pokémon Expansion Pass,\" titled \"Thrilling Decorations,\" today (December 2, 2026) at 11:00 p.m. Ahead of the video's release, it is currently being streamed on the official YouTube channel.",
+      "source": {
+        "url": "https://www.4gamer.net/games/945/G094534/20261202027/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/945/G094534/20261202027/SS/002.png",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-3253a5",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Gal☆Gan Switch Collection,\" a shoot 'em up game that sends girls into ecstasy with just a glance, will be released on April 8, 2027. It bundles three Switch titles from the series into a single game.",
+      "title_ja": "眼力で女の子を昇天させるSTG「ぎゃる☆がん すいっちこれくしょん」，2027年4月8日に発売。シリーズのSwitch版3作品を1本に収録",
+      "dates": {},
+      "description": "Inti Creates announced today that it will release the Switch game “Gal☆Gan Switch Collection” on April 8, 2027. This title bundles three Switch versions of the “Gal☆Gan” shooting game series into a single package. In the series, players use their gaze to send the girls who confess their feelings to the afterlife.",
+      "source": {
+        "url": "https://www.4gamer.net/games/063/G106312/20261202020/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/063/G106312/20261202020/SS/001.jpg",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "game-202612021640-rss-1f30af",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Pokémon suddenly began a mysterious livestream titled \"Setting up...\" The main broadcast is scheduled to begin today at 11:00 PM.",
+      "title_ja": "ポケモン，「セッティング中......。」という謎の配信を突然開始。本編は本日23：00開始予定",
+      "dates": {},
+      "description": "Today (December 2, 2026), Pokémon launched a livestream titled “Setting Up...” on its official YouTube channel. According to the stream’s description, the start time is listed as 11:00 p.m., and viewers are asked to wait for further notice.",
+      "source": {
+        "url": "https://www.4gamer.net/games/999/G999905/20261202016/"
+      },
+      "tags": [
+        "game-news",
+        "anime"
+      ],
+      "thumbnail": "https://www.4gamer.net/games/999/G999905/20261202016/SS/001.png",
+      "_source_id": "4gamer"
+    },
+    {
+      "id": "vtuber-202612011733-pplx-bac76f",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"hololive Dreams\" (abbreviated as \"HoloDori\") to Set Up a Booth at South Korea's \"Anime×Game Festival 2026\"!",
+      "title_ja": "『hololive Dreams』（略称「ホロドリ」）韓国「Anime×Game Festival 2026」へのブース出展が決定！",
+      "description": "\"hololive Dreams,\" the official game jointly developed and operated by Cover and QualiArts, will have a booth at the \"Anime×Game Festival 2026,\" to be held in South Korea from December 4 to 6, 2026. The venue will feature a demo area and limited-edition flyers, and a stage event featuring hololive talents will be livestreamed on the official YouTube channel.",
+      "source": {
+        "url": "https://hololivepro.com/news/20261127-%e3%80%8ehololive-dreams%e3%80%8f%ef%bc%88%e7%95%a5%e7%a7%b0%e3%80%8c%e3%83%9b%e3%83%ad%e3%83%89%e3%83%aa%e3%80%8d%ef%bc%89%e9%9f%93%e5%9b%bd%e3%80%8canimexgame-festival-2026%e3%80%8d%e3%81%b8/"
+      },
+      "tags": [
+        "vtuber"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-27"
+      },
+      "location": "韓国「Anime×Game Festival 2026」会場",
+      "thumbnail": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/20261127_main.webp"
+    },
+    {
+      "id": "vtuber-202612011733-pplx-7b69c8",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"Hololive Mahjong -Holojan-\" officially launches today! A special live stream featuring an all-star lineup will be held on November 27 to celebrate the release!",
+      "title_ja": "『ホロライブ麻雀 -ホロじゃん-』が本日より正式サービス開始！11月27日に豪華メンバーによるリリース記念生配信実施！",
+      "description": "\"Hololive Mahjong -Holo-Jan-,\" a new game developed through a collaboration between Cover and Aiming, officially launched on November 25. This is the first mahjong game featuring a total of 37 Hololive talents, and a live stream celebrating the release—featuring Shirakami Fubuki, Nekomata Okayu, Usada Pekora, and Kirara Vivi—will be held starting at 8:00 PM on November 27.",
+      "source": {
+        "url": "https://hololivepro.com/news/20261125-%e3%80%8e%e3%83%9b%e3%83%ad%e3%83%a9%e3%82%a4%e3%83%96%e9%ba%bb%e9%9b%80-%e3%83%9b%e3%83%ad%e3%81%98%e3%82%83%e3%82%93-%e3%80%8f%e3%81%8c%e6%9c%ac%e6%97%a5%e3%82%88%e3%82%8a%e6%ad%a3%e5%bc%8f/"
+      },
+      "tags": [
+        "vtuber"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-25"
+      },
+      "thumbnail": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261125_main.webp"
+    },
+    {
+      "id": "vtuber-202612011733-pplx-3896e1",
+      "categories": [
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "A video featuring \"Shiragane Noel\" introducing winter tourist spots in Oita Prefecture is set to be released!",
+      "title_ja": "「白銀ノエル」が冬の大分県の観光地を紹介する動画の公開決定！",
+      "description": "Cover has announced the release of a video featuring Noel Shirogane—a Hololive member originally from Oita Prefecture—introducing winter tourist spots in Oita Prefecture. Starting November 27, a total of four videos—covering gourmet food, activities, scenic views, and hot springs—will be released every Friday, and newly illustrated acrylic stands featuring her in a yukata will be placed at tourist spots throughout the prefecture.",
+      "source": {
+        "url": "https://hololivepro.com/news/20261124-02-38/"
+      },
+      "tags": [
+        "vtuber"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-24"
+      },
+      "location": "大分県",
+      "thumbnail": "https://hololive.hololivepro.com/wp-content/uploads/2026/11/261124_main2.webp"
+    },
+    {
+      "id": "other-202612011733-pplx-ad16e1",
+      "categories": [
+        "other"
+      ],
+      "status": "active",
+      "title": "\"Persona Series The Animation POP UP STORE\" Opens Today at SHIBUYA TSUTAYA IP Bookstore!",
+      "title_ja": "「Persona Series The Animation POP UP STORE」 本日よりSHIBUYA TSUTAYA IP書店で開催！",
+      "description": "Starting December 1, 2026, the “Persona Series The Animation POP UP STORE” is being held at the “Aniplex Official Store” inside the SHIBUYA TSUTAYA IP Bookstore. The lineup features merchandise featuring original illustrations by CloverWorks from the *Persona 3* movie, the TV anime series *Persona 4* and *Persona 4: The Golden*, and *Persona 5*, and a portion of the set used for filming *Mayonaka Nama TV* is also on display.",
+      "source": {
+        "url": "https://p-ch.jp/news/27181/"
+      },
+      "tags": [
+        "other"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-12-01"
+      },
+      "location": "SHIBUYA TSUTAYA IP書店内「アニプレックスオフィシャルストア」",
+      "thumbnail": "https://p-ch.jp/wp-content/uploads/2026/11/261201_1_eyecatch.jpg"
+    },
+    {
+      "id": "other-202612011733-pplx-407417",
+      "categories": [
+        "other"
+      ],
+      "status": "active",
+      "title": "\"‘SMELL’ POP-UP SHOP at AMNIBUS STORE -blue-\" is set to take place!",
+      "title_ja": "「『SMELL』 POP UP SHOP in AMNIBUS STORE -blue-」が開催決定！",
+      "description": "Arma Bianca Co., Ltd. will host the “SMELL POP-UP SHOP in AMNIBUS STORE -blue-” starting December 18, 2026. In addition to offering a wide range of merchandise featuring brand-new illustrations based on the “sporty” concept from *SMELL* by Nagabe-sensei, the event will also include special purchase bonuses.",
+      "source": {
+        "url": "https://prtimes.jp/main/html/rd/p/000009815.000016064.html"
+      },
+      "tags": [
+        "other"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-26"
+      },
+      "location": "MAGNET by SHIBUYA109 5F／AMNIBUS STORE -blue-（東京都渋谷区神南1-23-10）",
+      "thumbnail": "https://prcdn.freetls.fastly.net/release_image/16064/9815/16064-9815-c289178c31b43a25cee9d34728bf6382-1140x640.jpg?width=1950&height=1350&quality=85%2C75&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+    },
+    {
+      "id": "game-202612011733-pplx-d8c6de",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "\"Garry's Mod\" Celebrates the 20th Anniversary of Its Steam Release. A Long History in Which Player-Created Content Has Sustained the Sandbox",
+      "title_ja": "「Garry's Mod」がSteam版発売20周年。プレイヤーが生み出す遊びが，サンドボックスを支えてきた長い歴史",
+      "description": "Facepunch Studios' physics-based sandbox game \"Garry's Mod\" celebrated the 20th anniversary of its Steam release on November 29, 2026, and a commemorative video was released. Originally created as a free mod for “Half-Life 2,” the game has seen a wide variety of player-driven gameplay emerge, with cumulative sales exceeding 29.6 million copies.",
+      "source": {
+        "url": "https://www.4gamer.net/games/062/G106237/20261130008/"
+      },
+      "tags": [
+        "game"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-30"
+      },
+      "thumbnail": "https://www.4gamer.net/games/062/G106237/20261130008/SS/001.jpg"
+    },
+    {
+      "id": "game-202612011733-pplx-5f5c4d",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "A teaser trailer for a brand-new game title from Furyu has been released. What do the silver-haired girl and the ethereal, beautiful piano melody hint at?",
+      "title_ja": "フリュー完全新作ゲームタイトルのティザー映像が公開。白銀の髪の少女と儚く美しいピアノの旋律が示すものは",
+      "description": "Furyu has launched an official X account for a brand-new game title and has begun releasing teaser videos. The video features a girl with silver hair and a delicate, beautiful piano melody; further details are scheduled to be revealed during the “INDIE Live Expo 2026.12.1” stream on December 1, 2026, at 7:00 PM.",
+      "source": {
+        "url": "https://www.famitsu.com/article/202611/95495"
+      },
+      "tags": [
+        "game"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-30"
+      },
+      "thumbnail": "https://cimg.kgl-systems.io/camion/files/95495/thumbnail_qbdb.jpeg?x=1280"
+    },
+    {
+      "id": "game-202612011733-pplx-155616",
+      "categories": [
+        "game"
+      ],
+      "status": "active",
+      "title": "Marvelous is implementing a program to support employees in finding new opportunities outside the company as part of a restructuring of its consumer business. The company is seeking approximately 65 volunteers for early retirement. It is reviewing its development structure and focusing on titles that leverage the company’s strengths.",
+      "title_ja": "マーベラス、コンシューマ事業の構造改革に伴い社外転進支援制度を実施。希望退職者を約65名募集。開発体制を見直し、自社の強みを生かせるタイトルに注力",
+      "description": "On November 27, 2026, Marvelous announced that, as part of structural reforms in its consumer business, it would implement an external career transition support program and recruit approximately 65 employees for voluntary retirement. In light of environmental changes such as the expansion of development scale and the lengthening of development cycles, the company plans to transition to a flexible development structure that combines in-house development with external collaboration, while focusing its efforts on titles that leverage its core strengths.",
+      "source": {
+        "url": "https://www.famitsu.com/article/202611/95304"
+      },
+      "tags": [
+        "game"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-27"
+      },
+      "thumbnail": "https://cimg.kgl-systems.io/camion/files/95304/thumbnail_Iqub.jpg?x=1280"
+    },
+    {
+      "id": "figure-202612011733-pplx-95df59",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "A lottery sale for the second round of orders for the \"S.H.Figuarts Tsubakuro\" action figure has been announced on Preban! Registration begins at 4:00 PM on November 27.",
+      "title_ja": "可動フィギュア「S.H.Figuarts つば九郎」の2次受注分がプレバンにて抽選販売実施決定！11月27日16時より受付開始",
+      "description": "BANDAI SPIRITS will hold a lottery sale on Premium Bandai for the second round of orders for the “S.H.Figuarts Tsubakuro,” a three-dimensional figure based on the Tokyo Yakult Swallows mascot “Tsubakuro.” Orders will be accepted from 4:00 PM on November 27 through 11:00 PM on December 6. The price is 6,600 yen, and the figure will also go on sale at Tamashii Store locations in Japan starting November 28.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2159813.html"
+      },
+      "tags": [
+        "figure"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-27"
+      },
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2159/813/001_l.jpg"
+    },
+    {
+      "id": "figure-202612011733-pplx-1f49dd",
+      "categories": [
+        "figure"
+      ],
+      "status": "active",
+      "title": "\"Gundam ZERO\" from the latest Gundam series, \"Mobile Suit Gundam RG XARX-ZERO,\" is coming to the METAL ROBOT Soul line. Details will be announced on November 30.",
+      "title_ja": "ガンダム最新作「機動戦士ガンダムRG XARX-ZERO」から「ガンダムZERO」がMETAL ROBOT魂で登場。11月30日に詳細公開",
+      "description": "BANDAI SPIRITS will reveal details on November 30 for the “METAL ROBOT Soul Alex Zero,” an articulated figure based on the “Gundam ZERO”—the main mobile suit from the new series “Mobile Suit Gundam RG XARX-ZERO,” scheduled to air in April 2027. A teaser image shows the figure from behind, revealing a design that conveys the heft of the die-cast construction and a spine-like structure.",
+      "source": {
+        "url": "https://hobby.watch.impress.co.jp/docs/news/2159806.html"
+      },
+      "tags": [
+        "figure"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-27"
+      },
+      "thumbnail": "https://asset.watch.impress.co.jp/img/hbw/docs/2159/806/main_l.jpg"
+    },
+    {
+      "id": "anime-202612011733-pplx-ddcf69",
+      "categories": [
+        "anime"
+      ],
+      "status": "active",
+      "title": "\"Neko Neko Sangokushi\" Set for Broadcast and Streaming in 2027! Cast Details Revealed, Including Koichi Yamadera and Yu Kobayashi",
+      "title_ja": "『ねこねこ三国志』2027年放送・配信決定！　山寺宏一、小林ゆうらキャスト情報が解禁",
+      "description": "\"Neko Neko Sangokushi,\" by Kenji Sonishi, the creator of \"Neko Neko Japanese History,\" is being adapted into an anime and will air and stream starting January 18, 2027, on tvk TV Kanagawa as part of the program \"Neko no Hitaido Wide NEO\" and other platforms. The key visual and teaser PV have been unveiled, and the cast—including narrator Koichi Yamadera and Yuu Kobayashi as Liu Bei—as well as the theme song for *Neko Neko Sangokushi*, “Jinbō Neko,” have been announced.",
+      "source": {
+        "url": "https://www.animatetimes.com/news/details.php?id=1796091735"
+      },
+      "tags": [
+        "anime"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-12-01"
+      },
+      "thumbnail": "https://www.animatetimes.com/wp-content/uploads/2024/11/531282111e2999ce2e85f6d1a75fb932671f04254f4752_60672843_73b933106755c477493c4743d8ce3c35c283ad69.jpeg"
+    },
+    {
+      "id": "anime-202612011733-pplx-b67769",
+      "categories": [
+        "anime"
+      ],
+      "status": "active",
+      "title": "\"I'll Become King in 100 Days\" Premieres January 6, 2027! Teaser PV & Key Visual Unveiled | Kohei Amasaki, Hiro Shimono, and Ayane Sakura Cast as Voice Actors",
+      "title_ja": "『俺が100日で王になる』2027年1月6日より放送開始！ ティザーPV＆キービジュアル解禁｜声優に天﨑滉平さん、下野紘さん、佐倉綾音さんが決定",
+      "description": "It has been announced that the completely original anime *I’ll Become King in 100 Days*, created, directed, and written by Li Haoling, will begin airing on Fuji TV’s “B8station” on January 6, 2027. Along with this announcement, a teaser PV and key visual were unveiled, and the voice cast was revealed: Kohei Amasaki as Min, Hiro Shimono as Retsu, and Ayane Sakura as Xiaohong.",
+      "source": {
+        "url": "https://www.animatetimes.com/news/details.php?id=1796022486"
+      },
+      "tags": [
+        "anime"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-30"
+      },
+      "thumbnail": "https://www.animatetimes.com/wp-content/uploads/2024/11/531282111e2999ce2e85f6d1a75fb932671f04254f4752_60672843_73b933106755c477493c4743d8ce3c35c283ad69.jpeg"
+    },
+    {
+      "id": "anime-202612011733-pplx-2d5a8b",
+      "categories": [
+        "anime"
+      ],
+      "status": "active",
+      "title": "The TV anime *The Ordinary-Looking Young Lady: Why Did This Happen After I Reincarnated as the Villainess in a Otome Game World?* will premiere in January 2027! Key Visual, Main PV, and Theme Song Revealed | Voice Cast Includes Yuki Kaji, Amane Amamiya, and Others",
+      "title_ja": "TVアニメ『モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～』2027年1月放送開始！ キービジュアル・メインPV、主題歌解禁｜声優に梶裕貴さん、雨宮天さんら",
+      "description": "A TV anime adaptation of Shirokuro’s manga *Mob-Face Lady: Why Did It Turn Out Like This Even Though I Reincarnated as the Villainess in a Otome Game World?* has been confirmed, and it will begin airing on tvk TV Kanagawa on January 7, 2027. The key visual and main promotional video have been released, and the main cast—including Ayaka Ohashi, Yuki Kaji, and Sora Amamiya—as well as the theme song performed by Hinata Kashiwagi have been announced.",
+      "source": {
+        "url": "https://www.animatetimes.com/news/details.php?id=1796004462"
+      },
+      "tags": [
+        "anime"
+      ],
+      "_source": "perplexity",
+      "dates": {
+        "display": "2026-11-30"
+      },
+      "thumbnail": "https://www.animatetimes.com/wp-content/uploads/2024/11/531282111e2999ce2e85f6d1a75fb932671f04254f4752_60672843_73b933106755c477493c4743d8ce3c35c283ad69.jpeg"
     },
     {
       "id": "anime-202612010816-rss-5cdf96",
@@ -60954,7 +63256,7 @@
         "anime",
         "event"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "\"Machi★Asobi Vol. 31\" is finally here! October 17 (Sat) – 18 (Sun)!",
       "title_ja": "「マチ★アソビ vol.31」10/17(土)～18(日)いよいよ開催！",
       "dates": {
@@ -60970,7 +63272,8 @@
         "nitroplus"
       ],
       "thumbnail": "https://www.nitroplus.co.jp/goods/assets_c/2026/07/6578ec729ebc7b767b13c0ed53b5eea26ede35a6-thumb-autox60-8942.jpg",
-      "_source_id": "nitroplus-news"
+      "_source_id": "nitroplus-news",
+      "updated": "2026-12-02T16:48:55.271281+09:00"
     },
     {
       "id": "vtuber-202610200154-rss-d19b5a",
@@ -61000,7 +63303,7 @@
       "categories": [
         "vtuber"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "[Nijisanji] New Auditions for VTA Seeking New VTubers: Applications Now Open for 4 Categories",
       "title_ja": "【にじさんじ】新たなVTuberを求めるVTA新規オーディション4種の募集を開始",
       "dates": {
@@ -61015,7 +63318,8 @@
         "vtuber"
       ],
       "thumbnail": "https://assets.moguravr.com/uploads/2026/10/ed14e3779377ae71d2fe8baf393ee887-kix.1zxgbjwrsp34-1024x576.webp",
-      "_source_id": "moguravr-com"
+      "_source_id": "moguravr-com",
+      "updated": "2026-12-02T16:48:55.271336+09:00"
     },
     {
       "id": "vtuber-202610200154-rss-a82e9f",
@@ -61114,7 +63418,7 @@
       "categories": [
         "vtuber"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "VTuber agency PROJECT NEBULA to cease operations in February 2027",
       "title_ja": "VTuber事務所PROJECT NEBULA、2027年2月で活動終了",
       "dates": {
@@ -61129,7 +63433,8 @@
         "vtuber"
       ],
       "thumbnail": "https://assets.moguravr.com/uploads/2026/10/424b21e1619304095ecc2cda64c6509b-kix.p9zwzkvj4vo2-1024x615.webp",
-      "_source_id": "moguravr-com"
+      "_source_id": "moguravr-com",
+      "updated": "2026-12-02T16:48:55.271373+09:00"
     },
     {
       "id": "vtuber-202610200154-rss-26d145",
@@ -61159,7 +63464,7 @@
       "categories": [
         "vtuber"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "Free, open-source VTuber app \"RusTuberV\" released; compatible with both Windows and Mac",
       "title_ja": "無料・オープンソースのVTuberアプリ「RusTuberV」公開、Win/Mac両対応",
       "dates": {
@@ -61174,7 +63479,8 @@
         "vtuber"
       ],
       "thumbnail": "https://assets.moguravr.com/uploads/2026/10/08280d996aa1b5ac6db18cc52b98c8ca-kix.9t2k29frcu1x.webp",
-      "_source_id": "moguravr-com"
+      "_source_id": "moguravr-com",
+      "updated": "2026-12-02T16:48:55.271390+09:00"
     },
     {
       "id": "vtuber-202610200154-rss-0df5a6",
@@ -62401,7 +64707,7 @@
         "cosplay",
         "vtuber"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "Nijisanji × \"Touken Ranbu Pazugiri,\" a simple and refreshing puzzle game—collaboration stream announced!",
       "title_ja": "にじさんじ×かんたん爽快パズルゲーム『刀剣乱舞ぱずぎり』コラボ配信決定！",
       "dates": {
@@ -62416,7 +64722,8 @@
         "vtuber"
       ],
       "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/10/22a8eb51d2b03292ba4f00bce3111873-9.jpeg",
-      "_source_id": "cospot-media-com"
+      "_source_id": "cospot-media-com",
+      "updated": "2026-12-02T16:48:55.271670+09:00"
     },
     {
       "id": "cosplay-202610200153-rss-e2e1b9",
@@ -62444,7 +64751,7 @@
       "categories": [
         "cosplay"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "Cosplayer [Piichi] | A Playful, Pink-Haired Girl Who Loves Photography: \"Is It March?\" Cosplay",
       "title_ja": "コスプレイヤー【ぴいち】｜写真撮影好きなお茶目なピンク髪の少女「三月なのか」コスプレ",
       "dates": {
@@ -62459,7 +64766,8 @@
         "cosplay"
       ],
       "thumbnail": "https://cosplaytimes.jp/wp-content/uploads/2026/10/1E323D4E-EC91-4E8E-9F2C-F125EA8376F9-1-1280x720.jpeg",
-      "_source_id": "cosplaytimes-jp"
+      "_source_id": "cosplaytimes-jp",
+      "updated": "2026-12-02T16:48:55.271689+09:00"
     },
     {
       "id": "cosplay-202610200153-rss-c6a9a5",
@@ -62621,7 +64929,7 @@
       "categories": [
         "cosplay"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "[Why Read It Today?] Episode 20: Summer Volume ⑳ \"Silver Spoon\"",
       "title_ja": "【今日、読む理由。】第20話 夏の巻⑳　『銀の匙』",
       "dates": {
@@ -62635,14 +64943,15 @@
         "cospot-media-com"
       ],
       "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/07/20260611_column_01.jpg",
-      "_source_id": "cospot-media-com"
+      "_source_id": "cospot-media-com",
+      "updated": "2026-12-02T16:48:55.271742+09:00"
     },
     {
       "id": "cosplay-202610200153-rss-39d394",
       "categories": [
         "cosplay"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "[Taiwan Cosplay Event] What Is “Fancy Frontier (Kaitaku Anime Festival)”? A Summary of Venue, Access, and Hotel Information",
       "title_ja": "【台湾コスプレイベント】「Fancy Frontier（開拓動漫祭）」とは？会場・アクセス・ホテル情報まとめ",
       "dates": {
@@ -62657,7 +64966,8 @@
         "cosplay"
       ],
       "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/09/20260923_column_01.jpg",
-      "_source_id": "cospot-media-com"
+      "_source_id": "cospot-media-com",
+      "updated": "2026-12-02T16:48:55.271751+09:00"
     },
     {
       "id": "cosplay-202610200153-rss-2b5caf",
@@ -62686,7 +64996,7 @@
       "categories": [
         "cosplay"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "[Why You Should Read It Today] Episode 63: \"Horimiya\"",
       "title_ja": "【今日、読む理由。】第63話 『ホリミヤ』",
       "dates": {
@@ -62700,7 +65010,8 @@
         "cospot-media-com"
       ],
       "thumbnail": "https://cospot-media.com/wp-content/uploads/2026/07/20260611_column_01.jpg",
-      "_source_id": "cospot-media-com"
+      "_source_id": "cospot-media-com",
+      "updated": "2026-12-02T16:48:55.271769+09:00"
     },
     {
       "id": "cosplay-202610200153-rss-046ece",
@@ -63427,7 +65738,7 @@
         "figure",
         "event"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "VAKIT Platoon: \"Armored Trooper Votoms: The Gray Witch\" [MegaHouse]",
       "title_ja": "VAKIT プラトーン 『装甲騎兵ボトムズ 灰色の魔女』[メガハウス]",
       "dates": {
@@ -63442,7 +65753,8 @@
         "merchandise",
         "amiami"
       ],
-      "_source_id": "amiami-news"
+      "_source_id": "amiami-news",
+      "updated": "2026-12-02T16:48:55.271905+09:00"
     },
     {
       "id": "figure-202610200151-rss-e04533",
@@ -63498,7 +65810,7 @@
         "figure",
         "event"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "Trikkal: Operation Chewy Cheeks Pop-Up Store — Amiamina Dimension: EX Area — A new dimension has been unlocked. Scary…?",
       "title_ja": "トリッカル・もちもちほっぺ大作戦　ポップアップストア あみあみな次元：EXエリア 新たな次元が解放されました。恐ろし…い…？",
       "dates": {
@@ -63513,7 +65825,8 @@
         "merchandise",
         "amiami"
       ],
-      "_source_id": "amiami-news"
+      "_source_id": "amiami-news",
+      "updated": "2026-12-02T16:48:55.271929+09:00"
     },
     {
       "id": "figure-202610200151-rss-b6f7df",
@@ -63521,7 +65834,7 @@
         "figure",
         "event"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "\"ASTROBOT\" Nendoroid Surprise Astro 1.0 [Good Smile Company]",
       "title_ja": "『ASTROBOT』 ねんどろいどさぷらいず アストロ 1.0[グッドスマイルカンパニー]",
       "dates": {
@@ -63536,7 +65849,8 @@
         "merchandise",
         "amiami"
       ],
-      "_source_id": "amiami-news"
+      "_source_id": "amiami-news",
+      "updated": "2026-12-02T16:48:55.271940+09:00"
     },
     {
       "id": "figure-202610200151-rss-9d8a22",
@@ -63544,7 +65858,7 @@
         "figure",
         "event"
       ],
-      "status": "active",
+      "status": "ended",
       "title": "\"Rurudo Lion,\" an original character created by illustrator rurudo, makes its debut in a refreshing sailor outfit!",
       "title_ja": "イラストレーターrurudo氏が手掛けるオリジナルキャラクター「るるどらいおん」爽やかなマリンセーラー姿で登場！",
       "dates": {
@@ -63560,7 +65874,8 @@
         "amiami"
       ],
       "thumbnail": "https://news.amiami.jp/wp-content/uploads/2026/10/rurudo261015-IC-1.jpg",
-      "_source_id": "amiami-news"
+      "_source_id": "amiami-news",
+      "updated": "2026-12-02T16:48:55.271949+09:00"
     },
     {
       "id": "figure-202610200151-rss-89e664",
@@ -469919,6 +472234,1072 @@
       ],
       "thumbnail": "https://ogre.natalie.mu/media/news/comic/2026/0319/konosuba_eventvisual.jpg?imwidth=1280&imdensity=1",
       "_source_id": "natalie-anime"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-ff0fd4",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Moomin × Nakabayashi “Photo Stand Cards” Go on Sale in Early December! Send a Photo and a Message—They’re Ready to Display Right Away",
+      "title_ja": "ムーミン×ナカバヤシ「フォトスタンドカード」12月上旬発売！写真とメッセージを贈ってそのまま飾れる",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Features of the “Moomin” × Nakabayashi “Photo Stand Card” The “Photo Stand Card” is a photo card consisting of four cards connected in an accordion-style fold. It allows you to combine a photo and a message into a single gift, and the recipient can display it right away by propping the card up as a photo stand…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674360"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hiiragisara-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-a62acc",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Orders for the reissue of the \"C’CLOCK MASTERS\" voice actor digital clock—which announces the time in the voice of Takaya Haji—will be accepted for a limited two-month period starting December 4.",
+      "title_ja": "土師孝也さんの声で時刻を告げる声優デジタル時計「C’CLOCK MASTERS」復刻版が12月4日から2ヶ月限定受注",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Voice Actor Digital Watch “C’CLOCK MASTERS”: Takaya Haji Model Reissue The Takaya Haji model was originally sold on a made-to-order basis last year as part of the “C’CLOCK” voice actor digital watch series. Mr. Haji passed away suddenly during the order period, and many fans have been asking for it to be re-released...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674375"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-harukawahiyori-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-94fdd4",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "The \"Chikawa Anime Onigiri Bite-Size Bag\" Is Here! Open it up just like a convenience store to enjoy homemade onigiri.",
+      "title_ja": "『アニメちいかわ　おにぎりパクっと袋』が登場！手作りおにぎりをコンビニのように開封できる",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Features of the “Chikawa Anime Onigiri Bite-Size Bag” The key feature of the Onigiri Bite-Size Bag is that you simply pack your homemade onigiri into it, and it’s ready to go—plus, you don’t have to touch the onigiri directly when eating. To open it, just pull the center tab, just like with convenience store onigiri. …",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674332"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-harukawahiyori-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-91fe2f",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Hello Kitty's \"Hello Kitty Winter Ribbon\" Collection Goes on Pre-sale at Kiddyland on December 11! Check out the new mascot designs featuring ribbons and winter dresses.",
+      "title_ja": "ハローキティ「Hello Kitty Winter Ribbon」がキデイランドで12月11日先行販売！リボンと冬のワンピース姿の新デザインマスコットに注目",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Hello Kitty's winter collection, \"Hello Kitty Winter Ribbon,\" is now available at Kiddyland. As the name suggests, \"Hello Kitty Winter Ribbon\" is a Hello Kitty series centered around ribbons and winter. White, gray...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674387"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-ayasemachika-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-8ff1a4",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Beginner's Pack\" Now Available in *Pokémon Champions*! Includes 5 Guaranteed Rare Ball Tickets",
+      "title_ja": "『Pokémon Champions』に「ビギナーズパック」登場！レアボール確定チケット5枚入り",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Bonus Content for the “Beginner’s Pack” in *Pokémon Champions*: The pack includes five bonus items—a box expansion, battle music, and three types of tickets. With the box and tickets, you’ll be able to enjoy *Pokémon Champions* even more comfortably…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674384"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hinatayuzu-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-8c6bcf",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Bonbon Drop Stickers: 8 New Sanrio Character Designs! Three Designs—Little Twin Stars, Pochacco, and Kogimyun—Make Their Debut",
+      "title_ja": "ボンボンドロップシール サンリオキャラクターズ新デザイン8柄！リトルツインスターズ・ポチャッコ・こぎみゅんの3柄が初登場",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Bonbon Drop Stickers: 8 New Sanrio Characters Designs This new collection features a total of 8 designs: 3 patterns making their debut in the Sanrio Characters Bonbon Drop Sticker series, combined with 5 monochrome designs. The official photos showcase the plump, glossy...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674328"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hinatayuzu-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-795d4d",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "All 20 new Charmy Kitty items are now available at Thank You Mart! A romantic collection featuring lace and ribbons",
+      "title_ja": "サンキューマートにチャーミーキティの新商品全20アイテムが登場！レースとリボンをあしらったロマンティックな世界観",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Thank You Mart’s New “Charmy Kitty” Products Feature a Romantic Theme of Lace and Ribbons. The theme of this series is a romantic aesthetic featuring lace and ribbons. In the main visual, roses and ribbons are layered against a pink heart and lace frame, and...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674342"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-ayasemachika-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-6d4f58",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"The Chikawa Movie\" will air during the time slot starting around 9:00 p.m. on the first night of the \"2026 FNS Kayōsai\"! A special medley featuring three songs, including \"Rabbit Rap.\"",
+      "title_ja": "『映画ちいかわ』は『2026 FNS歌謡祭』第1夜21時頃からの枠に！「うさぎラップ」など3曲のSPメドレー",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"The Chikawa Movie\" to Perform a Special Medley on Night 1 of the \"2026 FNS Kayōsai\" According to the Night 1 schedule, \"The Chikawa Movie\" is listed for the time slot starting around 9:00 PM. Tonight’s performance will feature a special medley created exclusively for the FNS Kayōsai…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674186"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hazukimahiro-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-3694a6",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Hatsune Miku × Cinnamoroll\" Luminasta Figures Will Be Re-Released Starting December 4! Check Out Their Matching Hair Buns",
+      "title_ja": "「初音ミク×シナモロール」Luminastaフィギュアが12月4日より順次再登場！おそろいのみみむすびヘアに注目",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Highlights of the “Hatsune Miku × Cinnamoroll” Luminasta Figure: This single-variant figure is packed with “matching” elements featuring Miku and Cinnamoroll. The unique cuteness of this collaboration is all brought together on a single base. The figure measures approximately 8 × 21 cm in total length. The feet…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674207"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hinatayuzu-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-35d4dc",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Cinnamoroll & Pompompurin Are Throwing a Party on 17LIVE♪ Limited-Time Animated Gifts Available in the “Sanrio Characters Party” Collaboration",
+      "title_ja": "シナモロール＆ポムポムプリンが17LIVEでパーティー♪ コラボ「Sanrio characters Party」で期間限定アニメーションギフトが登場",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Cinnamoroll and Pompompurin × 17LIVE “Sanrio Characters Party” Campaign Visual: In the campaign visual, Cinnamoroll and Pompompurin appear side by side. The two stand out against a soft pastel-colored background, creating a gentle atmosphere...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674339"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-fujisakinene-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-32047e",
+      "categories": [
+        "otaku-news",
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "Fren E. Rustario’s 1st Mini Album “FACETS” Released! Comments from the Artist and 6 Songwriters Revealed [Nijisanji]",
+      "title_ja": "フレン・E・ルスタリオ1st Mini Album『FACETS』発売！本人＆楽曲クリエイター6組のコメント公開【にじさんじ】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "What’s Nijisanji’s Fren E. Rustario’s 1st Mini Album “FACETS” Like? “FACETS” is Fren E. Rustario’s first mini-album. TOKOTOKO, Carlos Hakamada (Saize P), TeddyL…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674349"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp",
+        "vtuber"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-hinatayuzu-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-2a7c9d",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Sanrio Characters' \"Retro Mini Boston Bag\" goes on sale December 3! Four retro-cute designs featuring Hello Kitty, Usahana, and the Sugar Bunnies",
+      "title_ja": "サンリオキャラクターズの「レトロミニボストンバッグ」が12月3日発売！ハローキティやウサハナ、シュガーバニーズのレトロかわいい全4柄",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Features of Sun Art’s “Sanrio Characters Retro Mini Boston Bag”: This item is a cute, mini version of the classic Boston bag, a familiar sight among travel bags. It measures approximately 19 cm wide × 13.5 cm high × 6 cm deep (excluding the handle), and is just a little…",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674190"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-ayasemachika-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-1c8b91",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "The third installment of the mojojojo × BREEZE collaboration goes on sale December 4! Introducing the HAPPYBAG, featuring matching sets for parents and children",
+      "title_ja": "mojojojo×BREEZEコラボ第3弾が12月4日発売！親子でお揃いにできるHAPPYBAGが登場",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Christmas & New Year's Theme! Highlights of the 3rd mojojojo × BREEZE Collaboration This marks the third collaboration between BREEZE, operated by F·O·International Co., Ltd., and mojojojo. The theme is Christmas and New Year's. mojojojo's characters...",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674307"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-fujisakinene-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-134349",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "All 4 styles from the Monchhichi × Pink Latte collaboration for kids will go on sale sequentially starting December 4! A plush shoulder bag is also coming soon.",
+      "title_ja": "モンチッチ×ピンク ラテのジュニア向けコラボ全4型が12月4日より順次発売！ぬいぐるみショルダーも登場",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Features of the Monchhichi × Pink Latte Collaboration “Monchhichi” is a character that originated as a stuffed animal, first released by Sekiguchi in 1974. It was a doll with a design that was novel at the time—a stuffed animal body with a soft vinyl head and limbs—and its trademark features are its pacifier-sucking pose and freckles. 20&#8230;",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674218"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-ayasemachika-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021643-rss-0da758",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "A special video for the second installment of the \"Poko a Pokémon Expansion Pass,\" \"Heart-Pounding Decoration,\" will be released on December 2 at 11:00 PM! Who are the Pokémon dancing on stage?",
+      "title_ja": "『ぽこ あ ポケモン エキスパンションパス』第2弾「どきどきデコレーション」特別映像が12月2日23時公開！ステージで踊るポケモンの正体は？",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Highlights of the Special Video for \"Poko a Pokémon Expansion Pass\" Volume 2: \"Heart-Pounding Decoration\" The announcement posed the question: \"Who is the Pokémon that keeps dancing on stage…?\" On the stage bathed in light, the series logo and Volume 2, \"Heart-Pounding...\"",
+      "source": {
+        "url": "https://nijimen.kusuguru.co.jp/topics/674371"
+      },
+      "tags": [
+        "nijimen-kusuguru-co-jp"
+      ],
+      "thumbnail": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/writer-fujisakinene-150x150.jpg",
+      "_source_id": "nijimen-kusuguru-co-jp"
+    },
+    {
+      "id": "otaku-news-202612021641-rss-8664b6",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Where Can You Stream the “GOD EATER” Anime? Subscription Services Where You Can Rent It, and the Status on Netflix and Amazon Prime Video",
+      "title_ja": "「GOD EATER」アニメの配信はどこで見れる？レンタルできるサブスクとNetflix・アマプラの状況",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "We’ve looked into the streaming availability of the anime *GOD EATER*. It’s currently available for rental on DMM TV and Amazon Prime Video, and you can rent DVDs via mail order from TSUTAYA DISCAS. We’ve also compiled information on its availability on Netflix, as well as the plot summary and voice cast.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105278.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/961689.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021641-rss-6f1d29",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Where Can You Stream the 'Chitose-kun Is in a Ramune Bottle' Anime?\" We Investigate Unlimited Streaming Subscriptions and the Release Date for Season 2",
+      "title_ja": "「千歳くんはラムネ瓶のなか」アニメの配信はどこで見れる？見放題のサブスクと第2クールの配信日も調査",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime *Chitose-kun Is in a Ramune Bottle* is available for unlimited streaming on DMM TV, U-NEXT, Amazon Prime Video, Lemino, d Anime Store, Hulu, and other platforms. We’ve compiled information on the release date for the second season, why DMM TV is recommended, and the voice cast.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105279.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962758.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021641-rss-0d5999",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Sailor Moon\" × Universal Studios Finally Opens! Koto Mitsuishi (Usagi) and Hisako Kanemoto (Ami) Are Thrilled Too♪ \"My heart just keeps racing!\" \"It's truly a miraculous experience.\" [Wednesday, December 2]",
+      "title_ja": "「セーラームーン」×ユニバいよいよ開幕！うさぎ役・三石琴乃＆亜美役・金元寿子も大興奮♪「本当にときめきが止まらない！」「本当にミラクルな体験」【12月2日（水）】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "A special event was held to commemorate the “Sailor Moon” × Universal Studios Japan collaboration, which kicks off on Wednesday, December 2, 2026. Kotono Mitsuishi, who voices Usagi Tsukino, and Hisako Kanemoto, who voices Ami Mizuno, made an appearance to celebrate with the gathered fans.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105277.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962944.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-f28107",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "COMIC Luxeria Vol. 8 & Vol. 9 Released Simultaneously: “To celebrate our first anniversary, we’ve brought together a star-studded lineup of creators—from established, popular authors to up-and-coming talents making waves right now!”",
+      "title_ja": "COMICルクセリアVol.８＆Vol.９二冊同時発売　「1周年を記念して実力派の人気作家から今注目の新鋭作家まで豪華執筆陣が一挙集結！」",
+      "dates": {},
+      "description": "Melon Books’ commercial adult manga magazine “COMIC Luxeria” Vol. 8 / Vol. 9 [AA] will be released simultaneously on November 30, the official release date. Magazine information for Vol. 8 includes: “Luxeria Finally Celebrates Its 1st Anniversary!! To celebrate our first anniversary, a star-studded lineup of creators—from established, popular artists to up-and-coming talents currently making waves—has gathered all at once!!” and more.\n...",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665916.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://akibablog-imgsub.sakura.ne.jp/images/2026/dec/01/comic_luxuria/101-s.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-d39079",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Which Winter 2027 Anime Are You Most Looking Forward To? Survey Deadline: December 9",
+      "title_ja": "2027年冬アニメ、期待値の高い作品は？ アンケート〆切は12月9日",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Anime! Anime! is conducting a reader survey titled “Which Winter 2027 Anime Are You Most Looking Forward To?” The deadline is December 9.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105289.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962974.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-d10ba7",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "gonza: A Student's Mother -from A Friend's Mother- \"A Forbidden Physical Relationship, All-Out Adult S*x\"",
+      "title_ja": "gonza　教え子の母親 -from 友達の母親-　「禁断の肉体関係、大人の全力セッ◯ス」",
+      "dates": {},
+      "description": "gonza’s adult manga *My Student’s Mother -from A Friend’s Mother-* [AA] is already on sale in Akihabara. The back cover features the taglines “Stripping Down for Her Daughter to Seduce the Homeroom Teacher!?” and “A Blue-Collar Mom Who Lures a Clergyman into a Sexual Relationship Is Born♥,” while the manga description reads, “The ‘great...’ woven by two people who have engaged in a forbidden physical relationship...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665924.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/6/a/6aa20cf2.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-cea801",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"One-Punch Man\" Season 3 Is Set to Resume Soon; Broadcast Scheduled for January on TV Tokyo and Affiliates! New Footage Unveiled; New Cast Includes Yoko Hikasa and Others",
+      "title_ja": "『ワンパンマン』第3期が再開間近、1月からテレ東系で放送決定！新映像解禁、新キャストに日笠陽子ら",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The second promotional video for the second half of Season 3 of the anime *One-Punch Man* has been released. It has also been announced that the series will begin airing on January 9, 2027, on the TV Tokyo network (six stations) and BS TV Tokyo. The series is based on the manga by ONE and Yusuke Murata, serialized in Shueisha’s *Tona...*",
+      "source": {
+        "url": "https://0115765.com/archives/216162"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2026/12/20261201-huyasadb-1024x576.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-c733b4",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "LINE Allows Users to Remove Themselves from the Friends List of Those Who Have Blocked Them—But Only for Paid Members; Temporarily Free During the Early Access Period",
+      "title_ja": "LINE、ブロック相手の友だち一覧から自分を消せるように　ただし有料会員限定、先行期間は一時的に無料",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "LINE Yahoo will begin offering LINE's new \"Premium Block\" feature for free on a trial basis via LINE Lab starting December 2. This feature allows users to hide themselves from the friend lists of people they've blocked, and it will be officially launched this winter as a benefit for LYP Premium members...",
+      "source": {
+        "url": "https://0115765.com/archives/216122"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2024/07/0710-eiju591v-1024x453.jpeg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-c6070d",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "SINK: Mature Sisters, Sex Slave Inn “Wealthy Mature Women Are Actually Sex Slaves”",
+      "title_ja": "SINK　熟女姉妹、肉便器ペンション　「裕福な熟女が、実は肉便器」",
+      "dates": {},
+      "description": "SINK's adult manga *Mature Sisters: The Sex Slave Pension* [AA] is already on sale in Akihabara. The synopsis reads: “Kiyomi, the older sister and owner of the pension, is a super-horny mature woman who has nonstop sex with young men! Her younger sister, Akemi, is summoned by Kiyomi and ends up witnessing her sister’s lewd antics.” The obi reads: “Yu...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665929.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/a/3/a3c9ea75.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-babd45",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "BS12 Twelvie to Be Renamed \"BS12\" for Ease of Reference; Fishing Vision to Become \"BS12NEXT,\" Moving to a Two-Channel System",
+      "title_ja": "BS12トゥエルビ、呼びやすい「BS12」へ改称　釣りビジョンは「BS12NEXT」に改め2チャンネル体制へ",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "In April 2027, World Hi-Vision Channel will relaunch “BS Fishing Vision” and rename the channel “BS12NEXT.” Additionally, effective April 1 of the same year, “BS12 Twelvie” will be renamed “BS12,” and “...",
+      "source": {
+        "url": "https://0115765.com/archives/216088"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2026/12/20261201-p700cr31.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-b0e6b6",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Where Can You Stream the \"King of Tomb Raiding\" Anime? We Look Into Subscription Services Offering All 12 Episodes on Demand and the Voice Cast",
+      "title_ja": "「盗掘王」アニメの配信はどこで見れる？全12話見放題のサブスクと声優も調査",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime *The King of Tomb Raiders* is available for unlimited streaming on DMM TV, U-NEXT, Amazon Prime Video, Netflix, Lemino, d Anime Store, Hulu, and other platforms. We’ve also compiled information on why DMM TV is recommended, the total number of episodes, the voice cast, and the plot summary.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105290.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962694.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-a3a3b2",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"The best title ever,\" \"This will make you cry,\" \"The moment Shinichi confessed to Ran was...\"—Speculation is running wild, and fans are over the moon! Visuals for the latest \"Detective Conan\" movie have been revealed!!",
+      "title_ja": "「最高のタイトル」「これは泣ける」「新一が蘭に告白した時間は…」…考察も捗る＆ファン大歓喜！劇場版「名探偵コナン」最新作のビジュ発表!!",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "\"Detective Conan: The Two Detectives (Sherlock),\" a film commemorating the 30th anniversary of the \"Detective Conan\" movie series, has been announced. A promotional image has also been released, and fans on X are expressing their excitement and sharing their theories.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105288.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962975.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-a38081",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "E-suke: Hana-hime Junkie “A long-awaited best-of collection featuring a selection of works centered on pure love stories”",
+      "title_ja": "えーすけ　花姫ジャンキー　「純愛系作品を中心にセレクト、待望のベスト版」",
+      "dates": {},
+      "description": "E-suke’s adult manga *Hana Hime Junkie* [AA] will be released on November 30. According to the publisher, “This is a must-have collection that will satisfy both fans of pure love stories and fans of erotic content alike ♥” , “This long-awaited collection features a selection of works—primarily pure love stories—from the first three volumes published early in his career, plus previously uncollected material...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665899.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/8/3/836c964b.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-915e20",
+      "categories": [
+        "otaku-news",
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "Following Sony… Horipro Also Withdraws from the VTuber Agency Business, Citing “Inadequate Management Capabilities”; While Entertainment Companies Have Tried Their Hand at It, the Difficulty of “Sustaining It as a Business” Has Become Apparent",
+      "title_ja": "ソニーに続き…ホリプロもVTuber事務所から撤退「運営の力不足」エンタメ各社が挑戦も“事業として続ける”難しさ露見",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "On the 1st, Horipro announced that it would cease operations of its VTuber project “Nextopia” and management of its affiliated streamers as of December 31, 2026. “The streamers are not at fault.” Nextopia...",
+      "source": {
+        "url": "https://0115765.com/archives/216152"
+      },
+      "tags": [
+        "0115765-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2026/12/20261201-jeymomt0-1024x662.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-866f67",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Manga Adaptation: \"Youth Matching App\" Volume 2 (Final Volume) \"How Will Their Love Story and Youth End…?\"",
+      "title_ja": "コミカライズ　青春マッチングアプリ最終２巻　「2人の恋と青春のエンディングは…？」",
+      "dates": {},
+      "description": "Volume 2 [AA] of “Youth Matching App”—a manga adaptation by Yuu Miyahana of Enoshima Abyss’s light novel—was released on the 1st. The back cover reads, “At the school cultural festival, ‘Seifu Festival,’ their class decides to put on a puppet show,” and the obi tagline reads, “Privileges revoked, match dissolved. The end of their love and youth...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665926.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/7/4/748cebf6.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-855b21",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Aono Hako\" to Be Adapted into a Live-Action Movie! The sudden announcement sparked jubilant reactions, with fans asking, \"I wonder who will play Senpai Chinatsu?\" and saying, \"I'm so excited, I'm bursting with energy!\"",
+      "title_ja": "「アオのハコ」が実写映画化決定！突然の告知に「千夏先輩誰がやるんだろう」「楽しみすぎてやる気溢れてきた」と歓喜の声",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The official \"Aono Hako\" account has announced some surprising news, and fans on X are expressing growing excitement.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105291.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/963026.webp",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-840c7b",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Nuleane 2: ~The Story After Doing Naughty Things With My Big-Breasted Sister~ “I Want to Do It With My Sister Again…”",
+      "title_ja": "ヌレアネ２ ～巨乳の姉といやらしいコトをした後の話。～　「もう一度姉とヤリたい…」",
+      "dates": {},
+      "description": "The original doujinshi “Nureane 2: The Story After Doing Naughty Things with My Big-Breasted Sister,” by the circle HGT Lab (HGT Lab), arrived at Melon Akihabara Store No. 1 on November 30. The circle commented: “It’s been two months since I had sex with my older sister… I want to do it with her again… A younger brother who wants to sleep with his older sister even though he has a girlfriend…”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665895.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/1/e/1e500b2f.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-79ab3f",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Where Can You Stream the Second Season of the \"Blue Orchestra Season 2\" Anime? A Comparison of All-You-Can-Watch Subscription Services",
+      "title_ja": "「青のオーケストラ Season2」アニメ2期の配信はどこで見れる？見放題のサブスクを比較",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime series *Blue Orchestra Season 2* (21 episodes total) is available for unlimited streaming on DMM TV, U-NEXT, Lemino, d Anime Store, Hulu, Disney+, and other platforms. We’ll also introduce recommended streaming services and explain how to watch it on Amazon Prime Video.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105284.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962652.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-673c86",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Your Majesty, Please Forget Me\": Where Can You Stream the Anime? We Investigate How to Watch It for Free and How Many Episodes There Are",
+      "title_ja": "「陛下わたしを忘れてください」アニメの配信はどこで見れる？無料で見る方法や全何話かも調査",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime *Your Majesty, Please Forget Me* is available for unlimited streaming on DMM TV, U-NEXT, Amazon Prime Video, d Anime Store, FOD, TELASA, and other platforms. We’ve compiled information on why DMM TV is recommended, the total number of episodes, how to watch it for free, and details about the voice cast.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105283.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962675.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-60ab6c",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Gundam\" by Color × Sunrise Is Being Rebroadcast! It Starts on a Tokyo Local Station—Relive the \"Dream Team\" That Captivates Longtime Fans",
+      "title_ja": "カラー×サンライズによる『ガンダム』が再放送！東京ローカルで開始、往年のファンの心掴む“夢のタッグ”を復習",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "It has been announced that the TV anime *Mobile Suit Gundam GQuuuuuuX* (GQuuuuuuX), a joint production by Studio Color and Sunrise set to air in 2025, will be rebroadcast on TOKYO MX. Starting Tuesday, January 5, 2027, every Tuesday...",
+      "source": {
+        "url": "https://0115765.com/archives/216175"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2025/03/0328-2yj6hpmh-1024x576.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-56135d",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"One-Punch Man\": Yoko Hikasa and Mitsuo Iwata Join the Cast for the Second Half of Season 3! Second Promotional Video Unveiled",
+      "title_ja": "「ワンパンマン」日笠陽子＆岩田光央が3期第2クールの新キャストに！ PV第2弾もお披露目",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "It has been announced that the second half of Season 3 of the anime *One-Punch Man* will begin airing on January 9, 2027, on six stations in the TV Tokyo network. To mark the occasion, the second promotional video has been released, and the addition of Yoko Hikasa and Mitsuo Iwata to the cast has been announced. In addition, ahead of the broadcast, comments from a total of 11 cast members—including Shin Furukawa, Kaito Ishikawa, and Hikaru Midorikawa—have been released.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105286.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/963001.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-4c5092",
+      "categories": [
+        "otaku-news",
+        "vtuber"
+      ],
+      "status": "active",
+      "title": "\"Magic Knight Rayearth\" New Series—First in 30 Years—Spans Two Consecutive Seasons; First Half Nears Its End! Episode 9: \"An Unfulfilled Wish\" [Exclusive Stills]",
+      "title_ja": "『魔法騎士レイアース』30年ぶり新作は連続2クール、前半も終盤に！第9話「叶わぬ望み」【先行カット】",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Regarding the TV anime *Magic Knight Rayearth*, which has been airing in two consecutive seasons since October 2026, Episode 9, “An Unfulfilled Wish,” will begin airing and streaming today, Wednesday, December 2. Preview images and a synopsis have now been released. On terrestrial TV, it airs every Wednesday...",
+      "source": {
+        "url": "https://0115765.com/archives/216161"
+      },
+      "tags": [
+        "0115765-com",
+        "vtuber"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2026/12/20261201-6rmdeoh0-1024x576.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-48190a",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Chagata's First Manga Volume: Teach Me How to Reach an Orgasm! \"Brother and Sister's S◯X Lessons♥\"",
+      "title_ja": "ちゃがた初単行本　性的絶頂をおしえて！　「兄と妹のS◯Xレッスン♥」",
+      "dates": {},
+      "description": "Chagata’s first collected volume—an adult-oriented manga titled “Teach Me Sexual Climax!” [AA]—is already on sale in Akihabara. The back cover reads, “Learn by Seeing, Touching, and Orgasming,” and the comic’s description states, “From kissing to blowjobs to penetration—teaching a mature body about sex,” and “Teaching everything about the body and sex: the S... between an older brother and his younger sister...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665923.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/2/2/22bb4040.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-4571e9",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "TOKYO MX and MBS Unify Names of Their Friday Anime Slots; Kanto Local and Osaka-Based Stations Collaborate for the First Time to Air the Same Series",
+      "title_ja": "TOKYO MXとMBS、金曜アニメ枠名称を統一　関東ローカルと在阪局が初の連携、同一作品を放送",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "Tokyo Metropolitan Television (TOKYO MX) and MBS announced on the 1st that, starting in January 2027, they will unify their respective Friday anime programming blocks under the name “Ani-Palette.” This marks the first time that two stations have unified the name of their anime programming blocks across networks, and the first series...",
+      "source": {
+        "url": "https://0115765.com/archives/216109"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2024/06/0627-4at6gm8q.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-44a10a",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Hitoshi, the Stranger: The Girl Who'll Eat You Up \"Girls Who Want to Have Sex—Plenty to Choose From! ♥\"",
+      "title_ja": "しらないひとし　あなたを食べちゃう女のコ　「エッチしたい娘、超盛り沢山っ♥」",
+      "dates": {},
+      "description": "Shiranai Hitoshi’s adult manga *The Girl Who’ll Eat You Up* [AA] went on sale on November 30. The back cover features “Girls Who Can’t Wait to Do It, All Hot and Bothered ♥,” “ALL Horny Heroines! Shiranai Hitoshi’s 2nd Comic Collection ♥,” and an ad for the December issue of Kaiten Beast that reads “Let’s Get Naughty...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665901.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/9/4/94e35526.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-3df79f",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Where Can You Stream the “Kuroku Kuro” Anime? Here’s a Look at All-You-Can-Watch Subscription Services and the Total Number of Episodes",
+      "title_ja": "「クロムクロ」アニメの配信はどこで見れる？見放題サブスクと全何話かを紹介",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime series *Kuroku Kuro* is available for unlimited streaming on DMM TV, U-NEXT, d Anime Store, Hulu, Lemino, and FOD. Amazon Prime Video offers it for rental, and TSUTAYA DISCAS offers DVD rental by mail. Here’s a look at all the episodes, synopses, and voice actors.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105280.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962661.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-342fd8",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Where Can You Stream the \"Wandering Through Another World with Ridiculous Skills: Meals 2\" Anime? We Investigate Streaming Services Like Netflix That Offer Unlimited Viewing, Plus the Total Number of Episodes",
+      "title_ja": "「とんでもスキルで異世界放浪メシ2」アニメの配信はどこで見れる？Netflixなど見放題のサブスクと全何話かも調査",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime *Wandering Through Another World with Ridiculous Skills: Meals 2* is available for unlimited streaming on DMM TV, U-NEXT, Amazon Prime Video, Netflix, d Anime Store, Hulu, and other platforms. We’ve compiled information on the total number of episodes, release dates, why DMM TV is recommended, and the voice cast.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105282.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962875.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-303cb2",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Credit Card Rides\" Rapidly Expanding Across Regions; Visa Transactions See 90% Increase in Users; Reasons for Use Include \"Earning Rewards\" and \"Convenience of Not Having to Top Up\"",
+      "title_ja": "エリア急拡大する「クレカ乗車」Visa決済は利用者9割増加　利用動機に「ポイ活」「チャージ不要が便利」など",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "According to a survey on the usage of “Visa Contactless Payments” on public transportation and consumer attitudes released by Visa Worldwide Japan, the number of transactions in Japan as of the end of September 2026 had increased by approximately 90 percent compared to the same period the previous year. The survey found that the contactless payment method, which requires no pre-loading...",
+      "source": {
+        "url": "https://0115765.com/archives/216213"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2025/12/1216-lf2sugyp.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-24fa93",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Yoshitsuna Torii: “Adolescence Strips Us Bare: A ‘High School Girl-Centric [Romantic]’ Story”",
+      "title_ja": "鳥居ヨシツナ　思春期が私たちを脱がすんだ　「JK中心【イチャラブ】ストーリー」",
+      "dates": {},
+      "description": "Yoshitsuna Torii’s adult manga *Adolescence Strips Us Naked* [AA] went on sale on November 30. The manga description reads, “Features 6 works brimming with youthful passion!” The PDF promotional guide for bookstores states, “These [romantic] stories, centered on distinctive high school girl heroines, offer high practical value through realistic depictions...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665902.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://livedoor.blogimg.jp/geek/imgs/9/c/9c518cf5.jpg",
+      "_source_id": "akiba-blog"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-1c6f90",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"Dragon Ball\" Ending Scene Featuring Goku and Bulma \"Riding a Dinosaur\" Recreated as Figures! The \"Definitive Edition\" That Lets You Experience the Thrill of Adventure",
+      "title_ja": "『ドラゴンボール』エンディングの“恐竜に乗る”孫悟空＆ブルマをフィギュアで再現！冒険気分味わえる「決定版」と意気込み",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "MegaHouse, a hobby manufacturer within the Bandai Namco Group, is currently accepting pre-orders for its new figure, the “Desktop Real McCoy EX Dragon Ball: Son Goku, Bulma, and Dinosaur Ready-to-Display Figure.” The list price is 27,280 yen (tax included). ...",
+      "source": {
+        "url": "https://0115765.com/archives/216129"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2026/12/20261201-c548ekrz.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-1b98a1",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "What Will Anime Fans Choose as the “Kanji of the Year” for 2026? The survey deadline is December 8.",
+      "title_ja": "アニメファンが選ぶ2026年『今年の漢字』は？ アンケート〆切は12月8日",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "Anime! Anime! is conducting a reader survey titled “Which Kanji Will Anime Fans Choose as the ‘Kanji of the Year’ for 2026?” The deadline is December 8.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105287.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962238.png",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-10de9d",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"The Clumsy Senpai.\" Where Can You Stream the Anime? We Look Into Subscription Services Offering All 12 Episodes on Demand and the Voice Cast",
+      "title_ja": "「不器用な先輩。」アニメの配信はどこで見れる？全12話見放題のサブスクと声優も調査",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "The anime *Clumsy Senpai* is available for unlimited streaming on DMM TV, U-NEXT, Amazon Prime Video, Lemino, d Anime Store, Hulu, FOD, and other platforms. We’ve also compiled information on why DMM TV is recommended, the total number of episodes, the voice cast, and the plot summary.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105285.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962684.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-10a9e9",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "\"The Movie: Kotetsu-kun\"—Keep Your Memories with the Aliens Close at Hand! Original Stickers Now Available at \"Entertainment Print\"",
+      "title_ja": "「映画 こてつくん」宇宙人たちとの思い出を手元に！ オリジナルステッカーが「エンタメプリント」で発売中",
+      "dates": {
+        "display": "Dec 2, 2026"
+      },
+      "description": "As new content for “Entertainment Print,” a service that sells photo cards and stickers available for purchase at convenience store multi-function copiers, original stickers for *The Movie: Space Something-or-Other: Kotetsu-kun—Find the Alien Who Accidentally Showed Up!* have been on sale since December 1, 2026.",
+      "source": {
+        "url": "https://animeanime.jp/article/2026/12/02/105281.html"
+      },
+      "tags": [
+        "animeanime-jp"
+      ],
+      "thumbnail": "https://animeanime.jp/imgs/ogp_f/962979.jpg",
+      "_source_id": "animeanime-jp"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-0ebb11",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "Rakuten Mobile Significantly Increases Free Overseas Data Allowance from 2GB to 10GB, Closing the Gap with ahamo's 40GB Plan",
+      "title_ja": "楽天モバイル、海外無料データ容量を2GB→10GBに大幅増量　40GBのahamoに近づく",
+      "dates": {
+        "display": "Dec 1, 2026"
+      },
+      "description": "On the 1st, Rakuten Mobile launched the “Rakuten Mobile Borderless Program,” which increases the high-speed data allowance for international roaming from the previous 2 GB per month to 10 GB. To commemorate the launch, the additional 8 GB will be included in the data allowance of the user’s rate plan...",
+      "source": {
+        "url": "https://0115765.com/archives/216097"
+      },
+      "tags": [
+        "0115765-com"
+      ],
+      "thumbnail": "https://0115765.com/wp-content/uploads/2025/12/1212-qauqnl35-1024x770.jpg",
+      "_source_id": "0115765-com"
+    },
+    {
+      "id": "otaku-news-202612021640-rss-009afd",
+      "categories": [
+        "otaku-news"
+      ],
+      "status": "active",
+      "title": "IDOL×IDOL STORY! Volume 12: “I Can’t Just Be Eliminated Like This”",
+      "title_ja": "IDOL×IDOL STORY！１２巻　「このまま脱落するわけにはいかないんだ」",
+      "dates": {},
+      "description": "Volume 12 [AA] of Shotaro Tokunou’s manga series “IDOL×IDOL STORY!” went on sale on the 1st. The back cover reads: “As they prepare for a live battle divided into ‘White Stars’ and ‘Black Stars,’ the members of each group begin living together—. Each person moves toward the ideal idol they aspire to be,” and the obi tagline reads, “I can’t just be eliminated like this...”",
+      "source": {
+        "url": "https://akibablog.blog.jp/archives/51665931.html"
+      },
+      "tags": [
+        "akihabara",
+        "cafe",
+        "event",
+        "figure"
+      ],
+      "thumbnail": "https://akibablog-imgsub.sakura.ne.jp/images/2026/dec/02/idol_idol_story/101-s.jpg",
+      "_source_id": "akiba-blog"
     },
     {
       "id": "otaku-news-202612010815-rss-f71a39",
