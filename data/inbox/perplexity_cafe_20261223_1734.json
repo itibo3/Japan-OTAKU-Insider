@@ -1,0 +1,64 @@
+[
+  {
+    "id": "cafe-202612231734-pplx-da9cef",
+    "categories": [
+      "cafe"
+    ],
+    "status": "active",
+    "title": "[未翻訳] 「TVアニメ『カリスマ』SANDWICH CAFE」2027年1月より東京＆大阪＆愛知にて開催決定！描き起こしミニキャラのコラボメニュー＆オリジナルグッズが登場",
+    "title_ja": "「TVアニメ『カリスマ』SANDWICH CAFE」2027年1月より東京＆大阪＆愛知にて開催決定！描き起こしミニキャラのコラボメニュー＆オリジナルグッズが登場",
+    "description": "[未翻訳] TVアニメ『カリスマ』のコラボカフェが、洒落CAFEの東京・大阪・愛知3店舗で2027年1月に開催されます。サンドウィッチをテーマにした描き起こしミニキャラのコラボメニューやオリジナルグッズが登場し、来店予約は2026年12月23日18時から受け付けます。",
+    "source": {
+      "url": "https://prtimes.jp/main/html/rd/p/000000412.000048489.html"
+    },
+    "tags": [
+      "cafe"
+    ],
+    "_source": "perplexity",
+    "dates": {
+      "display": "2026-12-22"
+    },
+    "location": "洒落CAFE ハラカド店・心斎橋BIGSTEP店・名古屋セントラルパーク店",
+    "_url_verified": {
+      "status": 200,
+      "final_url": "https://prtimes.com/main/html/rd/p/000000412.000048489.html",
+      "error": "",
+      "page_title": "「TVアニメ『カリスマ』SANDWICH CAFE」2027年1月より東京＆大阪＆愛知にて開催決定！描き起こしミニキャラのコラボメニュー＆オリジナルグッズが登場",
+      "published_date": "2026-12-22 12:00:02",
+      "og_image": "https://prcdn.freetls.fastly.net/release_image/48489/412/48489-412-ccbd02a6d0207c7999f160f453e064e6-3900x2935.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    },
+    "thumbnail": "https://prcdn.freetls.fastly.net/release_image/48489/412/48489-412-ccbd02a6d0207c7999f160f453e064e6-3900x2935.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+    "_category_assigned_by": "gemini"
+  },
+  {
+    "id": "cafe-202612231734-pplx-a023a5",
+    "categories": [
+      "cafe"
+    ],
+    "status": "active",
+    "title": "[未翻訳] 大人気ゲーム「レイトン教授と蒸気の新世界」in ORBcafe開催決定！",
+    "title_ja": "大人気ゲーム「レイトン教授と蒸気の新世界」in ORBcafe開催決定！",
+    "description": "[未翻訳] 『レイトン教授と蒸気の新世界』の発売に合わせ、ORBcafe渋谷公園通り店・新宿東口の猫店・大阪北堀江店で期間限定コラボカフェが開催されます。初公開のコンセプトアート展示や特製コラボメニュー、限定グッズが用意され、利用は事前予約制・完全入替制です。",
+    "source": {
+      "url": "https://prtimes.jp/main/html/rd/p/000000022.000172777.html"
+    },
+    "tags": [
+      "cafe"
+    ],
+    "_source": "perplexity",
+    "dates": {
+      "display": "2026-12-17"
+    },
+    "location": "ORBcafe 渋谷公園通り店・新宿東口の猫店・大阪北堀江店",
+    "_url_verified": {
+      "status": 200,
+      "final_url": "https://prtimes.com/main/html/rd/p/000000022.000172777.html",
+      "error": "",
+      "page_title": "大人気ゲーム「レイトン教授と蒸気の新世界」in ORBcafe開催決定！",
+      "published_date": "2026-12-17 09:00:02",
+      "og_image": "https://prcdn.freetls.fastly.net/release_image/172777/22/172777-22-26c69d9d0eca4ac02e481ea6440b980b-1875x1250.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    },
+    "thumbnail": "https://prcdn.freetls.fastly.net/release_image/172777/22/172777-22-26c69d9d0eca4ac02e481ea6440b980b-1875x1250.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+    "_category_assigned_by": "gemini"
+  }
+]
